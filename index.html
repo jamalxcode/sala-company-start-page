@@ -76,7 +76,7 @@
                 "isPartOf": { "@id": "https://go.sala.company/#website" },
                 "about": { "@id": "https://go.sala.company/#org" },
                 "primaryImageOfPage": "https://go.sala.company/og-image.png",
-                "dateModified": "2026-11-10",
+                "dateModified": "2026-11-16",
                 "mainEntity": { "@id": "https://go.sala.company/#projects" }
             },
             {
@@ -425,6 +425,8 @@
 
         .badge { font-size: 0.66rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; white-space: nowrap; }
         .badge-new  { background: var(--new-bg); color: var(--new-ink); box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+        .badge-updated { background: var(--accent); color: var(--accent-ink); box-shadow: 0 1px 3px rgba(0,0,0,.25); }
+        .shot-wrap .badge-updated { position: absolute; top: 10px; left: 10px; z-index: 1; }
         .badge-beta { background: var(--beta-bg); color: var(--beta-ink); }
         .badge-live { background: var(--c-live); color: #fff; }
 
@@ -509,6 +511,44 @@
         .about details p { padding-bottom: 14px; }
         .faq-title { margin-top: 32px; }
 
+        /* ── Your apps, what's new, next to try ── */
+        .row-head .row-meta { font-size: 0.86rem; color: var(--text-muted); display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
+        .link-btn { font: inherit; font-weight: 600; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: none; }
+        .link-btn:hover { text-decoration: underline; }
+        .row-sub { color: var(--text-muted); margin: -6px 0 0; font-size: 0.95rem; }
+        .next-up { margin-top: 4px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: 0.95rem; color: var(--text-muted); }
+        .next-up a { font-weight: 700; text-decoration: none; }
+        .next-up a:hover { text-decoration: underline; }
+        .shelf .meta.pinned { color: var(--accent); font-weight: 600; }
+
+        /* Pin: a star on every card's screenshot, above the card link */
+        .pin { position: absolute; top: 8px; right: 8px; z-index: 2; width: 32px; height: 32px; border-radius: 999px; border: 0; padding: 0; display: grid; place-items: center; background: rgba(10,10,14,.62); color: #fff; cursor: pointer; opacity: 0; transition: opacity .15s, background .15s; }
+        .pin svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
+        .pin[aria-pressed="true"] { background: var(--accent); opacity: 1; }
+        .pin[aria-pressed="true"] svg { fill: currentColor; }
+        .card:hover .pin, .card:focus-within .pin, .pin:focus-visible { opacity: 1; }
+        @media (hover: none) { .pin { opacity: .9; width: 30px; height: 30px; } }
+        .mini .pin { top: 6px; right: auto; left: 6px; width: 26px; height: 26px; }
+        .mini .pin svg { width: 13px; height: 13px; }
+
+        /* Empty search: ways forward instead of a dead end */
+        #no-results .nr-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 14px; }
+        #no-results .nr-actions button, #no-results .nr-actions a { font: inherit; font-size: 0.9rem; font-weight: 600; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border-2); background: var(--surface); color: var(--text); cursor: pointer; text-decoration: none; }
+        #no-results .nr-actions button:hover, #no-results .nr-actions a:hover { background: var(--surface-2); }
+
+        /* Get updates dialog */
+        .follow-dialog { margin: auto; width: min(460px, calc(100% - 32px)); border: 1px solid var(--border); border-radius: 20px; padding: 24px; background: var(--surface); color: var(--text); box-shadow: 0 30px 60px -20px rgba(0,0,0,.45); }
+        .follow-dialog::backdrop { background: rgba(10,10,14,.5); }
+        .follow-dialog h2 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
+        .follow-dialog p { color: var(--text-muted); font-size: 0.93rem; }
+        .follow-opts { display: grid; gap: 10px; margin: 16px 0; }
+        .follow-opt { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border: 1px solid var(--border-2); border-radius: 14px; color: inherit; text-decoration: none; }
+        .follow-opt:hover { border-color: var(--accent); background: var(--accent-soft); }
+        .follow-opt b { font-size: 1rem; }
+        .follow-opt span { font-size: 0.86rem; color: var(--text-muted); }
+        .follow-dialog .small { font-size: 0.82rem; }
+        .follow-dialog .done { margin-top: 16px; font: inherit; font-weight: 700; height: 42px; padding: 0 20px; border-radius: 999px; border: 0; background: var(--ink); color: var(--ink-text); cursor: pointer; }
+
         footer {
             padding: 28px 0 40px;
             border-top: 1px solid var(--border);
@@ -548,6 +588,8 @@
             .ls-news { padding: 12px 14px; }
             .ls-prices a { min-width: 92px; padding: 9px 12px; }
             .grid.mini { grid-template-columns: 1fr; }
+            .row-head { flex-wrap: wrap; align-items: center; }
+            .row-head .section-title { font-size: 1.2rem; }
             .mini .shot-wrap { flex-basis: 104px; }
             .slide-text { left: 16px; right: 16px; bottom: 14px; }
             .slide-pitch { display: none; }
@@ -599,8 +641,8 @@
                 <h1 id="hero-title">Little apps, live data and arcade games. <em>Right in your browser.</em></h1>
                 <p class="lede">Find any radio station or live TV channel in a few taps, draw spirographs or chase a yeti up a mountain.<span class="lede-more"> Everything opens in one tap, on desktop or phone.</span></p>
                 <div class="cta">
-                    <a class="primary" href="#apps">Browse all apps</a>
-                    <a class="secondary" href="#live"><span class="pulse" aria-hidden="true"></span>What's live now</a>
+                    <a class="primary" id="cta-main" href="#apps">Browse all apps</a>
+                    <a class="secondary" id="cta-alt" href="#live"><span class="pulse" aria-hidden="true"></span>What's live now</a>
                 </div>
             </div>
 
@@ -675,11 +717,23 @@
             </ul>
         </section>
 
-        <!-- ── Just added: filled from the cards' data-added dates (last 45 days, newest first) ── -->
+        <!-- ── Your apps: the apps this visitor pinned or opened, kept only in this browser (localStorage "sala-go") ── -->
+        <section class="fresh" id="mine" aria-labelledby="mine-title" hidden>
+            <div class="row-head">
+                <h2 class="section-title" id="mine-title">Your apps</h2>
+                <p class="row-meta"><span id="mine-progress"></span><button class="link-btn" type="button" id="mine-forget">Forget</button></p>
+            </div>
+            <ul class="shelf" id="mine-shelf"></ul>
+            <p class="next-up" id="next-up" hidden></p>
+        </section>
+
+        <!-- ── Just added (first visit) or New since your last visit (returning): from data-added and data-updated ── -->
         <section class="fresh" id="fresh" aria-labelledby="fresh-title" hidden>
             <div class="row-head">
                 <h2 class="section-title" id="fresh-title">Just added</h2>
+                <p class="row-meta"><a class="link-btn follow-open" href="https://ntfy.sh/sala-company-new-apps" target="_blank" rel="noopener">🔔 Get updates</a></p>
             </div>
+            <p class="row-sub" id="fresh-sub" hidden></p>
             <ul class="shelf" id="shelf"></ul>
         </section>
 
@@ -908,7 +962,7 @@
                     <p>Radio, live TV and a retro iPod.</p>
                 </div>
                 <ul class="grid">
-                    <li class="item" data-added="2026-10-16" data-tags="sala radio internet radio online radio stations stream streaming player station finder station picker browse by country genre fm am music news talk jazz classical rock pop electronic somafm radio browser iprd m3u pls icecast shoutcast songs now playing presets favorites share sleep timer free">
+                    <li class="item" data-added="2026-10-16" data-updated="2026-11-10" data-update-note="New station finder" data-tags="sala radio internet radio online radio stations stream streaming player station finder station picker browse by country genre fm am music news talk jazz classical rock pop electronic somafm radio browser iprd m3u pls icecast shoutcast songs now playing presets favorites share sleep timer free">
                         <article class="card">
                             <div class="shot-wrap"><img class="shot" src="img/radio.jpg" width="640" height="400" alt="Sala Radio: the station picker up close, with columns for countries, genres and stations, France chosen and its stations listed with their logos" loading="lazy"></div>
                             <div class="card-body">
@@ -918,7 +972,7 @@
                             </div>
                         </article>
                     </li>
-                    <li class="item" data-added="2026-10-16" data-tags="sala video m3u tv video live tv television channels iptv iptv-org free-tv playlist m3u8 hls stream streaming player channel finder channel picker browse by language country genre airplay apple tv cast send share link vlc retro news sports movies music kids presets favorites free">
+                    <li class="item" data-added="2026-10-16" data-updated="2026-11-10" data-update-note="Channel finder and AirPlay to Apple TV" data-tags="sala video m3u tv video live tv television channels iptv iptv-org free-tv playlist m3u8 hls stream streaming player channel finder channel picker browse by language country genre airplay apple tv cast send share link vlc retro news sports movies music kids presets favorites free">
                         <article class="card">
                             <div class="shot-wrap"><img class="shot" src="img/video.jpg" width="640" height="400" alt="Sala Video: the channel picker up close, with columns for countries, genres and channels, Kuwait chosen and its Arabic channels listed with flags" loading="lazy"></div>
                             <div class="card-body">
@@ -1012,7 +1066,7 @@
             </section>
 
 
-            <p id="no-results" aria-live="polite">Nothing matches that yet. Try another word, or show all categories. More apps are on the way.</p>
+            <div id="no-results" aria-live="polite"><p id="nr-text">Nothing matches that yet. Try another word, or show all categories. More apps are on the way.</p><div class="nr-actions" id="nr-actions"></div></div>
 
             <!-- ── Newsletter, store and about ───────────────────── -->
             <div class="extras">
@@ -1081,6 +1135,10 @@
                     <p><a href="https://webai.sala.company">WebAI</a> downloads an open model such as Llama, Qwen or Gemma once and runs it on your own graphics chip through WebGPU. Your messages are processed on your device and never sent to a server.</p>
                 </details>
                 <details>
+                    <summary><h3>What does this page remember about me?</h3></summary>
+                    <p>Only what makes it quicker for you on this device: the apps you open and pin, and when you last visited, so it can show Your apps, what's new since your last visit and what to try next. It stays in your browser's local storage and is never sent anywhere (page views are counted anonymously with GoatCounter). <b>Forget</b>, next to Your apps, erases it, and nothing is lost by staying away.</p>
+                </details>
+                <details>
                     <summary><h3>How do I find a channel among thousands, and watch it on my Apple TV?</h3></summary>
                     <p><a href="https://video.sala.company">Sala Video</a> and <a href="https://radio.sala.company">Sala Radio</a> have a Finder-style picker: choose a language, a country and a genre, and the list shrinks to a handful of channels or stations, or type in the search box. On an iPhone, iPad or Mac in Safari, Sala Video's AirPlay button sends the channel to your Apple TV, which streams it by itself so you can lock your phone. You can also share a channel list as a link, or copy a channel's link to play it in VLC.</p>
                 </details>
@@ -1089,8 +1147,22 @@
 
         <footer>
             <p>&copy; 2026 <a href="https://www.sala.company">Sala Company</a>. Free web apps, live data and games, vibe coded and running in your browser.</p>
-            <p><a href="https://github.com/jamalxcode">GitHub</a> · <a href="https://mutawa.substack.com">Newsletter</a> · <a href="https://www.sala.company">Store</a></p>
+            <p><a class="follow-open" href="https://ntfy.sh/sala-company-new-apps" target="_blank" rel="noopener">🔔 Get updates</a> · <a href="https://github.com/jamalxcode">GitHub</a> · <a href="https://mutawa.substack.com">Newsletter</a> · <a href="https://www.sala.company">Store</a></p>
         </footer>
+
+        <!-- ── Get updates: optional alerts through ntfy (no sign-up), sent by .github/workflows/alerts.yml ── -->
+        <dialog class="follow-dialog" id="follow-dialog" aria-labelledby="follow-title">
+            <form method="dialog">
+                <h2 id="follow-title">Get updates</h2>
+                <p>Free alerts in the ntfy app or your browser. No sign-up and no email. Choose how often:</p>
+                <div class="follow-opts">
+                    <a class="follow-opt" href="https://ntfy.sh/sala-company-new-apps" target="_blank" rel="noopener"><b>When a new app launches</b><span>Only launches, so a few alerts a month at most.</span></a>
+                    <a class="follow-opt" href="https://ntfy.sh/sala-company-weekly" target="_blank" rel="noopener"><b>Weekly roundup</b><span>Monday mornings: new apps and big updates. Skipped in quiet weeks.</span></a>
+                </div>
+                <p class="small">ntfy opens with a Subscribe button. To change how often or stop, unsubscribe in ntfy at any time. ntfy needs no account, and this page never learns who subscribes.</p>
+                <button class="done" value="close">Done</button>
+            </form>
+        </dialog>
 
     </div><!-- /.wrap -->
 
@@ -1121,6 +1193,59 @@
         // An item's category: its own data-cat (cards in More) or its section's
         const catOf = item => item.dataset.cat || item.closest('.group').dataset.cat;
         const CAT_NAMES = { live: 'Live data', games: 'Games', ai: 'AI', watch: 'Watch & listen', create: 'Create' };
+        const nameOf = item => link(item).textContent.split(' — ')[0];
+        const lineOf = item => item.querySelector('.card-body p').textContent.trim();
+        const dayOf = t => new Date(t).toISOString().slice(0, 10);
+        const changedDay = item => item.dataset.updated && item.dataset.updated > item.dataset.added ? item.dataset.updated : item.dataset.added;
+        const dateFmt = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short' });
+
+        // ── Personal state, only in this browser: opened apps, pins and visits. Never sent anywhere; Forget clears it ──
+        const STORE = 'sala-go';
+        const fresh0 = () => ({ v: 1, opens: {}, pins: [], lastVisit: 0, prevVisit: 0 });
+        let me = fresh0();
+        try { me = Object.assign(fresh0(), JSON.parse(localStorage.getItem(STORE)) || {}); } catch (e) {}
+        const save = () => { try { localStorage.setItem(STORE, JSON.stringify(me)); } catch (e) {} };
+        // A visit starts after an hour away; "since your last visit" compares with the visit before this one
+        const now = Date.now();
+        if (!me.lastVisit || now - me.lastVisit > 3600000) me.prevVisit = me.lastVisit || 0;
+        me.lastVisit = now;
+        save();
+        // Each card is known by its link (origin + path); links into an app (e.g. Heat's markets) count for that app
+        const keyOfUrl = u => u.origin + u.pathname.replace(/\/$/, '');
+        const keyOf = item => keyOfUrl(new URL(link(item).href));
+        const byKey = new Map(), byOrigin = new Map();
+        items.forEach(i => { byKey.set(keyOf(i), i); const o = new URL(link(i).href).origin; if (!byOrigin.has(o)) byOrigin.set(o, i); });
+        const itemFor = href => { try { const u = new URL(href, location.href); if (u.origin === location.origin) return null; return byKey.get(keyOfUrl(u)) || byOrigin.get(u.origin) || null; } catch (e) { return null; } };
+        const tried = item => !!me.opens[keyOf(item)];
+        const pinned = item => me.pins.includes(keyOf(item));
+        function recordOpen(item) {
+            const k = keyOf(item), o = me.opens[k] || { n: 0 };
+            me.opens[k] = { n: o.n + 1, last: Date.now() };
+            save();
+        }
+        // Any link to an app counts as opening it: cards, carousel, shelves, the live strip, Heat's market links
+        const onOpen = e => { const a = e.target.closest && e.target.closest('a[href]'); const it = a && itemFor(a.href); if (it) recordOpen(it); };
+        document.addEventListener('click', onOpen, true);
+        document.addEventListener('auxclick', e => { if (e.button === 1) onOpen(e); }, true);
+        const daysAgo = t => {
+            const d = Math.floor((Date.now() - t) / DAY);
+            return d < 1 ? 'today' : d === 1 ? 'yesterday' : d < 7 ? d + ' days ago' : d < 30 ? Math.round(d / 7) + (d < 11 ? ' week ago' : ' weeks ago') : 'a while ago';
+        };
+        function tile(item, metaText, metaClass) {
+            const a = document.createElement('a');
+            a.href = link(item).href;
+            const img = document.createElement('img');
+            img.src = item.querySelector('.shot').getAttribute('src');
+            img.alt = ''; img.width = 172; img.height = 172; img.loading = 'lazy';
+            const name = document.createElement('span');
+            name.className = 'name'; name.textContent = nameOf(item);
+            const meta = document.createElement('span');
+            meta.className = 'meta' + (metaClass ? ' ' + metaClass : ''); meta.textContent = metaText;
+            a.append(img, name, meta);
+            const li = document.createElement('li');
+            li.append(a);
+            return li;
+        }
 
         // ── App count in the hero, the search box and on each filter ──
         document.getElementById('app-count').textContent = items.length + ' free apps';
@@ -1139,6 +1264,15 @@
             const badge = document.createElement('span');
             badge.className = 'badge badge-new';
             badge.textContent = 'New';
+            item.querySelector('.shot-wrap').append(badge);
+        });
+        // ── Updated badge: 21 days after data-updated (data-update-note says what changed), unless it's still New ──
+        items.forEach(item => {
+            if (!item.dataset.updated || age(item) <= 30 || (now - Date.parse(item.dataset.updated)) / DAY > 21) return;
+            const badge = document.createElement('span');
+            badge.className = 'badge badge-updated';
+            badge.textContent = 'Updated';
+            if (item.dataset.updateNote) badge.title = 'Updated ' + dateFmt.format(new Date(item.dataset.updated)) + ': ' + item.dataset.updateNote;
             item.querySelector('.shot-wrap').append(badge);
         });
 
@@ -1171,7 +1305,7 @@
                             video.append(source);
                         }
                         video.addEventListener('playing', () => video.classList.add('on'));
-                        wrap.insertBefore(video, wrap.querySelector('.badge-new, .play-hint'));
+                        wrap.insertBefore(video, wrap.querySelector('.badge, .play-hint, .pin'));
                     }
                     video.play().catch(() => {});
                 };
@@ -1188,32 +1322,118 @@
             });
         }
 
-        // ── Just added: anything from the last 45 days, newest first ──
-        const fresh = items.filter(i => age(i) <= 45).sort((a, b) => b.dataset.added.localeCompare(a.dataset.added)).slice(0, 10);
-        if (fresh.length) {
-            const shelf = document.getElementById('shelf');
-            const dateFmt = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short' });
-            fresh.forEach(item => {
-                const a = document.createElement('a');
-                a.href = link(item).href;
-                const img = document.createElement('img');
-                img.src = item.querySelector('.shot').getAttribute('src');
-                img.alt = '';
-                img.width = 172; img.height = 172;
-                img.loading = 'lazy';
-                const name = document.createElement('span');
-                name.className = 'name';
-                name.textContent = link(item).textContent.split(' — ')[0];
-                const meta = document.createElement('span');
-                meta.className = 'meta';
-                meta.textContent = CAT_NAMES[catOf(item)] + ' · ' + dateFmt.format(new Date(item.dataset.added));
-                a.append(img, name, meta);
-                const li = document.createElement('li');
-                li.append(a);
-                shelf.append(li);
-            });
-            document.getElementById('fresh').hidden = false;
+        // ── Pin: a star on each card puts the app first in Your apps ──
+        const pinSvg = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3.5l2.6 5.3 5.9.9-4.3 4.1 1 5.8-5.2-2.7-5.2 2.7 1-5.8-4.3-4.1 5.9-.9z"/></svg>';
+        function paintPin(btn, item) {
+            const on = pinned(item);
+            btn.setAttribute('aria-pressed', String(on));
+            btn.setAttribute('aria-label', (on ? 'Unpin ' : 'Pin ') + nameOf(item) + (on ? ' from' : ' to') + ' Your apps');
+            btn.title = on ? 'Pinned to Your apps' : 'Pin to Your apps';
         }
+        items.forEach(item => {
+            const btn = document.createElement('button');
+            btn.type = 'button';
+            btn.className = 'pin';
+            btn.innerHTML = pinSvg;
+            paintPin(btn, item);
+            btn.addEventListener('click', () => {
+                const k = keyOf(item);
+                me.pins = pinned(item) ? me.pins.filter(x => x !== k) : [...me.pins, k];
+                save();
+                paintPin(btn, item);
+                renderMine();
+            });
+            item.querySelector('.shot-wrap').append(btn);
+        });
+
+        // ── Your apps: pins first, then recently opened; how many apps you've tried; one thing to try next ──
+        const mine = document.getElementById('mine');
+        function renderMine() {
+            const pins = me.pins.map(k => byKey.get(k)).filter(Boolean);
+            const recent = items.filter(i => tried(i) && !pinned(i)).sort((a, b) => me.opens[keyOf(b)].last - me.opens[keyOf(a)].last);
+            const list = [...pins, ...recent].slice(0, 10);
+            const shelf = document.getElementById('mine-shelf');
+            shelf.replaceChildren(...list.map(i => pinned(i) ? tile(i, '★ Pinned', 'pinned') : tile(i, 'Opened ' + daysAgo(me.opens[keyOf(i)].last))));
+            const n = items.filter(tried).length;
+            document.getElementById('mine-progress').textContent = n ? 'Tried ' + n + ' of ' + items.length : '';
+            // Next to try: something new to you, in the same category as the app you opened last, newest first
+            const next = document.getElementById('next-up');
+            const last = recent[0] || items.filter(tried).sort((a, b) => me.opens[keyOf(b)].last - me.opens[keyOf(a)].last)[0];
+            const fresh1 = items.filter(i => !tried(i) && !pinned(i)).sort((a, b) => changedDay(b).localeCompare(changedDay(a)));
+            const pick = last && (fresh1.find(i => catOf(i) === catOf(last)) || fresh1[0]);
+            next.replaceChildren();
+            if (pick) {
+                next.append((last ? 'You opened ' + nameOf(last) + '. Next to try: ' : 'Next to try: '));
+                const a = document.createElement('a');
+                a.href = link(pick).href; a.textContent = nameOf(pick);
+                next.append(a, ' — ' + lineOf(pick));
+            } else if (n === items.length) {
+                next.append("You've tried every app here. ");
+                const b = document.createElement('a');
+                b.href = 'https://ntfy.sh/sala-company-new-apps'; b.className = 'follow-open'; b.textContent = '🔔 Get told when the next one launches';
+                next.append(b);
+                bindFollow(b);
+            }
+            next.hidden = !next.childNodes.length;
+            mine.hidden = !list.length;
+            mineHidden = mine.hidden;
+            if (typeof applyFilters === 'function') applyFilters();
+        }
+        let mineHidden = true;
+        document.getElementById('mine-forget').addEventListener('click', () => {
+            if (!confirm('Forget your pinned and recently opened apps, and your last visit, on this device?')) return;
+            try { localStorage.removeItem(STORE); } catch (e) {}
+            me = fresh0(); me.lastVisit = Date.now(); save();
+            document.querySelectorAll('.pin').forEach((btn, n) => paintPin(btn, items[n]));
+            renderMine();
+            setHero();
+        });
+
+        // ── What's new: "New since your last visit" for returning visitors (new and updated apps), else "Just added" ──
+        const freshSection = document.getElementById('fresh');
+        let fresh = [];
+        (function renderFresh() {
+            const shelf = document.getElementById('shelf');
+            const title = document.getElementById('fresh-title'), sub = document.getElementById('fresh-sub');
+            const meta = i => (i.dataset.updated && changedDay(i) === i.dataset.updated
+                ? 'Updated · ' + (i.dataset.updateNote || dateFmt.format(new Date(i.dataset.updated)))
+                : CAT_NAMES[catOf(i)] + ' · ' + dateFmt.format(new Date(i.dataset.added)));
+            const byChange = (a, b) => changedDay(b).localeCompare(changedDay(a));
+            if (me.prevVisit) {
+                const since = dayOf(me.prevVisit);
+                fresh = items.filter(i => changedDay(i) >= since).sort(byChange).slice(0, 10);
+                title.textContent = fresh.length ? 'New since your last visit' : 'Nothing new since your last visit';
+                if (!fresh.length) { sub.textContent = 'Everything here is as you left it on ' + dateFmt.format(new Date(me.prevVisit)) + '.'; sub.hidden = false; }
+            } else {
+                fresh = items.filter(i => (now - Date.parse(changedDay(i))) / DAY <= 45).sort(byChange).slice(0, 10);
+            }
+            shelf.replaceChildren(...fresh.map(i => tile(i, meta(i))));
+            shelf.hidden = !fresh.length;
+            freshSection.hidden = !fresh.length && !me.prevVisit;
+        })();
+
+        // ── Hero: one main action. Returning visitors get their last app back in one tap; first visits browse ──
+        function setHero() {
+            const main = document.getElementById('cta-main'), alt = document.getElementById('cta-alt');
+            const last = items.filter(tried).sort((a, b) => me.opens[keyOf(b)].last - me.opens[keyOf(a)].last)[0];
+            if (last && now - me.opens[keyOf(last)].last < 30 * DAY) {
+                main.href = link(last).href; main.textContent = 'Back to ' + nameOf(last);
+                alt.href = '#apps'; alt.textContent = 'Browse all apps';
+            } else {
+                main.href = '#apps'; main.textContent = 'Browse all apps';
+                alt.href = '#live'; alt.innerHTML = '<span class="pulse" aria-hidden="true"></span>What\'s live now';
+            }
+        }
+        setHero();
+
+        // ── Get updates: the dialog offers the two alert frequencies; without the dialog the link opens ntfy directly ──
+        const followDialog = document.getElementById('follow-dialog');
+        function bindFollow(a) {
+            if (!followDialog.showModal) return;
+            a.addEventListener('click', e => { e.preventDefault(); followDialog.showModal(); });
+        }
+        document.querySelectorAll('.follow-open').forEach(bindFollow);
+        followDialog.addEventListener('click', e => { if (e.target === followDialog) followDialog.close(); });
 
         // ── Featured carousel: dots, arrows, and a slow auto-advance that pauses on hover, focus or reduced motion ──
         const slides = [...document.querySelectorAll('.slide')];
@@ -1240,7 +1460,12 @@
         document.getElementById('next').addEventListener('click', () => { show(current + 1); stop(); });
         document.getElementById('carousel-nav').hidden = false;
         const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-        function start() { if (!still && !timer) timer = setInterval(() => show(current + 1), 6000); }
+        // One full cycle, then it rests on the first slide (a clear stopping point; arrows and dots still work)
+        let cycled = false;
+        function start() {
+            if (still || timer || cycled) return;
+            timer = setInterval(() => { if (current === slides.length - 1) { cycled = true; stop(); } show(current + 1); }, 6000);
+        }
         function stop() { clearInterval(timer); timer = null; }
         const carousel = document.querySelector('.carousel');
         carousel.addEventListener('mouseenter', stop);
@@ -1309,13 +1534,18 @@
         setInterval(refreshLive, 120000);
         document.addEventListener('visibilitychange', refreshLive);
 
-        // ── Surprise me: open a random app ──
-        document.getElementById('surprise').addEventListener('click', () => {
-            location.href = link(items[Math.floor(Math.random() * items.length)]).href;
+        // ── Surprise me: a random app you haven't tried yet (any app once you've tried them all) ──
+        const surprise = document.getElementById('surprise');
+        surprise.setAttribute('aria-label', 'Surprise me: open a random app you haven\'t tried yet');
+        surprise.addEventListener('click', () => {
+            const pool = items.filter(i => !tried(i));
+            const pickFrom = pool.length ? pool : items;
+            const it = pickFrom[Math.floor(Math.random() * pickFrom.length)];
+            recordOpen(it);
+            location.href = link(it).href;
         });
 
         // ── Filters and search ──
-        const freshSection = document.getElementById('fresh');
         let activeCategory = 'all';
         let searchQuery    = '';
 
@@ -1332,8 +1562,29 @@
                 group.hidden = shown === 0;
                 total += shown;
             });
-            freshSection.hidden = !fresh.length || activeCategory !== 'all' || !!searchQuery;
+            const browsing = activeCategory === 'all' && !searchQuery;
+            freshSection.hidden = !browsing || (!fresh.length && !me.prevVisit);
+            mine.hidden = !browsing || mineHidden;
             document.getElementById('no-results').style.display = total === 0 ? 'block' : 'none';
+            if (total === 0) noResults();
+        }
+
+        // ── No results: say what was searched and offer a way forward ──
+        function noResults() {
+            const text = document.getElementById('nr-text'), box = document.getElementById('nr-actions');
+            text.textContent = searchQuery
+                ? 'No app matches “' + search.value.trim() + '”' + (activeCategory !== 'all' ? ' in ' + CAT_NAMES[activeCategory] : '') + ' yet.'
+                : 'Nothing here yet. More apps are on the way.';
+            const btn = (label, fn) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.addEventListener('click', fn); return b; };
+            const acts = [];
+            if (searchQuery) acts.push(btn('Clear search', () => { search.value = ''; searchQuery = ''; applyFilters(); search.focus(); }));
+            if (activeCategory !== 'all') acts.push(btn('Search all categories', () => filters[0].click()));
+            // A few apps to try instead: new to you first, newest first
+            items.filter(i => !tried(i)).concat(items.filter(tried)).sort((a, b) => changedDay(b).localeCompare(changedDay(a))).slice(0, 3).forEach(i => {
+                const a = document.createElement('a'); a.href = link(i).href; a.textContent = 'Try ' + nameOf(i); acts.push(a);
+            });
+            acts.push(btn('🔔 Get updates', () => followDialog.showModal ? followDialog.showModal() : (location.href = 'https://ntfy.sh/sala-company-new-apps')));
+            box.replaceChildren(...acts);
         }
 
         filters.forEach(btn => {
@@ -1351,8 +1602,20 @@
         });
         // Searching from the top of the page jumps down to the results
         search.addEventListener('keydown', (e) => {
-            if (e.key === 'Enter') document.getElementById('apps').scrollIntoView({ behavior: still ? 'auto' : 'smooth' });
+            if (e.key !== 'Enter') return;
+            const shown = items.filter(i => !i.hidden);
+            if (searchQuery && shown.length === 1) { link(shown[0]).click(); return; }   // one match: open it
+            document.getElementById('apps').scrollIntoView({ behavior: still ? 'auto' : 'smooth' });
         });
+        // "/" jumps to the search box from anywhere on the page (not while typing in a field)
+        document.addEventListener('keydown', (e) => {
+            if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) || document.activeElement.isContentEditable) return;
+            e.preventDefault();
+            search.focus();
+        });
+        if (matchMedia('(hover: hover) and (pointer: fine)').matches) search.placeholder += '  Press /';
+
+        renderMine();
 
         // ?q=… in the address (e.g. go.sala.company/?q=heat) starts with that search, as the site's structured data promises
         const q = new URLSearchParams(location.search).get('q');

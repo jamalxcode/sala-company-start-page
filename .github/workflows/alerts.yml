@@ -1,0 +1,49 @@
+# "🔔 Get updates" on go.sala.company: free ntfy.sh alerts, at the frequency each follower chose.
+#   sala-company-new-apps: one alert when a push adds a new app card to index.html
+#   sala-company-weekly:   Monday morning roundup of new and updated apps (data-added / data-updated); quiet weeks send nothing
+# The site itself is served by GitHub Pages from main; this workflow only sends alerts.
+name: Update alerts
+
+on:
+  push:
+    branches: [main]
+    paths: [index.html]
+  schedule:
+    - cron: '17 6 * * 1'   # Mondays 06:17 UTC (09:17 in Kuwait)
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: 'new (compare with the previous commit) or weekly'
+        default: weekly
+      dry_run:
+        description: 'Print the alerts instead of sending them'
+        type: boolean
+        default: true
+
+permissions:
+  contents: read
+
+jobs:
+  alerts:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 2
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Send alerts
+        env:
+          DRY_RUN: ${{ github.event_name == 'workflow_dispatch' && inputs.dry_run && '1' || '' }}
+          MODE: ${{ github.event_name == 'schedule' && 'weekly' || github.event_name == 'push' && 'new' || inputs.mode }}
+        run: |
+          if [ "$MODE" = new ]; then
+            git show HEAD~1:index.html > "$RUNNER_TEMP/prev.html" 2>/dev/null || rm -f "$RUNNER_TEMP/prev.html"
+            node tools/alerts.mjs new "$RUNNER_TEMP/prev.html"
+          else
+            node tools/alerts.mjs weekly
+          fi
