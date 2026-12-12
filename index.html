@@ -8,15 +8,15 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Free Browser AI, Games, News &amp; Market Heatmaps | Sala Company</title>
+    <title>The Chicken Test | Games and AI tools by Sala Company</title>
 
     <!-- SEO Meta Tags -->
-    <meta name="description" content="Free in your browser: live world news with breaking alerts, crypto, forex and bond yield heatmaps, a Kuwaiti roguelike, private AI chat and retro games.">
+    <meta name="description" content="Which chicken game is more fun to play? Try Claude’s game and ChatGPT Astra’s game, then explore more projects by Jamal Faisal Almutawa in Kuwait.">
     <meta name="author" content="Sala Company">
     <meta name="robots" content="index, follow, max-image-preview:large">
     <meta name="color-scheme" content="light dark">
-    <meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
-    <meta name="theme-color" content="#0e1016" media="(prefers-color-scheme: dark)">
+    <meta name="theme-color" content="#ffffff" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#17171c" media="(prefers-color-scheme: dark)">
     <meta name="google-site-verification" content="LjxJzI_WdWVjPSrXVIuK3ZUKzkQnvFWQ4S6rG7Hor7s" />
     <meta name="msvalidate.01" content="AB401577A0F811D3E64D7B79DFC6D1DB" />
     <link rel="canonical" href="https://go.sala.company/">
@@ -26,1179 +26,994 @@
     <meta property="og:site_name" content="Sala Company">
     <meta property="og:locale" content="en_US">
     <meta property="og:url" content="https://go.sala.company/">
-    <meta property="og:title" content="Free Browser AI, Games, Live News &amp; Market Heatmaps">
-    <meta property="og:description" content="Live world news, crypto, forex, metals, energy and bond yield heatmaps, a Kuwaiti roguelike, private AI chat and retro games. Free, in your browser.">
-    <meta property="og:image" content="https://go.sala.company/og-image.png">
-    <meta property="og:image:width" content="1200">
-    <meta property="og:image:height" content="630">
-    <meta property="og:image:alt" content="The Sala Company page of free browser tools and games">
+    <meta property="og:title" content="The Chicken Test | Games and AI tools by Sala Company">
+    <meta property="og:description" content="Which chicken game is more fun to play? Try Claude’s game and ChatGPT Astra’s game, then explore more projects by Jamal Faisal Almutawa in Kuwait.">
+    <meta property="og:image" content="https://go.sala.company/img/astra.jpg">
+    <meta property="og:image:alt" content="Chicken Cross at sunset">
 
     <!-- Twitter Card -->
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Free Browser AI, Games, Live News &amp; Market Heatmaps">
-    <meta name="twitter:description" content="Live world news, market heatmaps, a Kuwaiti roguelike, private AI chat and retro games. Free, in your browser.">
-    <meta name="twitter:image" content="https://go.sala.company/og-image.png">
+    <meta name="twitter:title" content="The Chicken Test | Games and AI tools by Sala Company">
+    <meta name="twitter:description" content="Which chicken game is more fun to play? Try Claude’s game and ChatGPT Astra’s game, then explore more projects by Jamal Faisal Almutawa in Kuwait.">
+    <meta name="twitter:image" content="https://go.sala.company/img/astra.jpg">
 
     <!-- Favicon -->
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicon-48.png">
-    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/svg+xml" href="favicon.svg">
+    <link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png">
+    <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
 
     <!-- Inter, hosted here (no calls to Google), as on heat and news -->
-    <link rel="preload" href="/fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
-
-    <!-- Theme before first paint: a saved choice (light / dark) wins over the system setting -->
-    <script>
-        try { const t = localStorage.getItem('theme'); if (t === 'light' || t === 'dark') document.documentElement.dataset.theme = t; } catch (e) {}
-    </script>
-
-    <!-- Structured Data: the site (its search box takes ?q=), this page, the company, and every project on the page in page order. Keep the ItemList in step with the cards. -->
-    <script type="application/ld+json">
+    <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<script type="application/ld+json">{
+  "@context": "https://schema.org",
+  "@graph": [
     {
-        "@context": "https://schema.org",
-        "@graph": [
-            {
-                "@type": "WebSite",
-                "@id": "https://go.sala.company/#website",
-                "name": "Sala Company: AI Tools & Games",
-                "alternateName": "Sala Company",
-                "description": "Free browser-based live news, market heatmaps, games and AI tools from Sala Company.",
-                "url": "https://go.sala.company/",
-                "inLanguage": "en",
-                "publisher": { "@id": "https://go.sala.company/#org" },
-                "potentialAction": { "@type": "SearchAction", "target": "https://go.sala.company/?q={search_term_string}", "query-input": "required name=search_term_string" }
-            },
-            {
-                "@type": "WebPage",
-                "@id": "https://go.sala.company/#webpage",
-                "url": "https://go.sala.company/",
-                "name": "Free Browser AI, Games, News & Market Heatmaps | Sala Company",
-                "isPartOf": { "@id": "https://go.sala.company/#website" },
-                "about": { "@id": "https://go.sala.company/#org" },
-                "primaryImageOfPage": "https://go.sala.company/og-image.png",
-                "dateModified": "2026-11-16",
-                "mainEntity": { "@id": "https://go.sala.company/#projects" }
-            },
-            {
-                "@type": "Organization",
-                "@id": "https://go.sala.company/#org",
-                "name": "Sala Company",
-                "url": "https://www.sala.company/",
-                "logo": "https://go.sala.company/apple-touch-icon.png",
-                "sameAs": ["https://mutawa.substack.com", "https://github.com/jamalxcode"]
-            },
-            {
-                "@type": "ItemList",
-                "@id": "https://go.sala.company/#projects",
-                "name": "Sala Company projects",
-                "numberOfItems": 30,
-                "itemListElement": [
-                    { "@type": "ListItem", "position": 1,  "item": { "@type": "WebApplication", "name": "Sala News: The World Now", "url": "https://news.sala.company", "image": "https://go.sala.company/img/news.jpg", "description": "Live world headlines from about 95 news, OSINT and disaster sources, refreshed every few minutes, with breaking-news alerts and videos from 29 news channels.", "applicationCategory": "NewsApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 2,  "item": { "@type": "WebApplication", "name": "Heat: Crypto Heatmap", "url": "https://heat.sala.company", "image": "https://go.sala.company/img/heat.jpg", "description": "Heatmap of the top 100 coins with RSI, trend, point & figure, momentum and suggested stop-losses, plus a daily signal scorecard.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 3,  "item": { "@type": "WebApplication", "name": "Heat: Forex Heatmap", "url": "https://heat.sala.company/forex/", "description": "48 currencies against the US dollar from official ECB rates, with trend and momentum readings.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 4,  "item": { "@type": "WebApplication", "name": "Heat: Precious Metals Heatmap", "url": "https://heat.sala.company/metals/", "description": "Gold, silver, platinum and palladium per ounce, next to tokenized gold and Bitcoin.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 5,  "item": { "@type": "WebApplication", "name": "Heat: Oil and Gas Energy Heatmap", "url": "https://heat.sala.company/energy/", "description": "WTI and Brent crude, diesel, gasoline, and US and European natural gas from the futures markets.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 6,  "item": { "@type": "WebApplication", "name": "Heat: US ETF Heatmap", "url": "https://heat.sala.company/etfs/", "description": "112 of the most traded US stock ETFs, grouped into the US market, the 11 sectors, industries and themes, and countries, with RSI, trend, volume and suggested stop-losses.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 7,  "item": { "@type": "WebApplication", "name": "Heat: Government Bond Yield Curves", "url": "https://heat.sala.company/rates/", "image": "https://go.sala.company/img/rates.jpg", "description": "Official government bond yield curves for the US, euro area, UK, Japan, China, India and more: 10-year and real yields, ten years of history, and whether each curve is normal, flat or inverted.", "applicationCategory": "FinanceApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 8,  "item": { "@type": "WebApplication", "name": "Flattery: Software Clones, Rated by the Crowd", "url": "https://flattery.sala.company", "image": "https://go.sala.company/img/flattery.jpg", "description": "An app store of free clones, reverse-engineered and reimagined versions of popular apps, found on X and Hacker News, rated by how people reacted and checked on GitHub. Updated every 8 hours.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 9,  "item": { "@type": "VideoGame", "name": "Rizq: A Kuwaiti Roguelike", "url": "https://rizq.sala.company", "image": "https://go.sala.company/img/rizq.jpg", "description": "A Brogue-inspired roguelike set in modern Kuwait: build a camel herd, trade and bank, survive the desert and reach 100,000 KD. Free on desktop and phone.", "genre": "Roguelike", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 10, "item": { "@type": "VideoGame", "name": "Heli Attack", "url": "https://heliattack.sala.company", "image": "https://go.sala.company/img/heli.jpg", "description": "A modern take on the 1981 arcade cave shooters: fly a helicopter through six stages, shoot and bomb, destroy fuel tanks to refuel, beat the gunship boss and grab the data core. Checkpoints, power-ups, chiptune music, keyboard, gamepad and touch controls.", "genre": "Shooter", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 11, "item": { "@type": "VideoGame", "name": "Sand Digger", "url": "https://sand.sala.company", "image": "https://go.sala.company/img/sand.jpg", "description": "A desert digging arcade game inspired by Dig Dug: a Bedouin kid tunnels through the dunes, slings pebbles at uromastyx lizards and venom-spitting cobras, and drops clay pots on them. Realistic sand, an original Hijaz-scale tune, and keyboard and touch controls.", "genre": "Arcade", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 12, "item": { "@type": "VideoGame", "name": "Yeti", "url": "https://yeti.sala.company", "image": "https://go.sala.company/img/yeti.jpg", "description": "An arcade climbing game: a penguin climbs icy ledges to rescue a chick from a snowball-throwing yeti, jumping snowballs, dodging seals and pulling the bolts that hold up the peak. Keyboard, gamepad and touch controls.", "genre": "Platformer", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 13, "item": { "@type": "VideoGame", "name": "Last Marine Standing", "url": "https://last.sala.company", "image": "https://go.sala.company/img/last.jpg", "description": "A classic 90s first-person shooter in the browser: the Chocolate Doom engine in WebAssembly with Freedoom's 4 episodes and 36 levels, full sound and music, and saved games kept in your browser.", "genre": "First-person shooter", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 14, "item": { "@type": "VideoGame", "name": "3D Rubik's Cube", "url": "https://cube.sala.company", "image": "https://go.sala.company/img/cube.jpg", "description": "An interactive 3D Rubik's Cube with scramble, solve and hints, built with React and Three.js.", "genre": "Puzzle", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 15, "item": { "@type": "VideoGame", "name": "Vibe Coded Breakout", "url": "https://breakout.sala.company", "image": "https://go.sala.company/img/breakout.jpg", "description": "Breakout 2.0: 76 levels across 4 themed worlds with boss fights, Multi-Ball, rockets, lasers, super bombs and stars to earn. The original 2025 version is still playable side by side.", "genre": "Arcade", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 16, "item": { "@type": "VideoGame", "name": "Galactic Defender", "url": "https://galacticdefender.sala.company", "image": "https://go.sala.company/img/galactic.jpg", "description": "A vibe coded, Galaga-inspired space shooter.", "genre": "Shooter", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 17, "item": { "@type": "WebApplication", "name": "How: see how anything works, pulled apart", "url": "https://how.sala.company", "image": "https://go.sala.company/img/how.jpg", "description": "Type a thing — a combustion engine, scissors, a can opener, how a house is built — and get one exploded view with numbered parts, a few short steps, a fun fact, photos of the real thing and a 3D model to spin, in 17 languages including Arabic. The gallery and shared answers open free; making a new page uses your own OpenRouter account for the AI.", "applicationCategory": "EducationalApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 18, "item": { "@type": "WebApplication", "name": "Scene to Story: AI writes a story from your video", "url": "https://story.sala.company", "image": "https://go.sala.company/img/story.jpg", "description": "Record, upload or pick a YouTube clip up to a minute long; the AI reads the text on screen, listens to the dialogue and writes the moment as prose, a poem or a screenplay, in any language including Arabic. The video stays on your device; the AI is paid for through your own OpenRouter account.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 19, "item": { "@type": "WebApplication", "name": "WebAI: Private Browser AI Chat", "url": "https://webai.sala.company", "image": "https://go.sala.company/img/webai.jpg", "description": "Chat with open AI models (Llama, Phi, Mistral, Qwen, Gemma, TinyLlama) that run entirely on your device through WebGPU. Nothing you type leaves the browser.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser with WebGPU)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 20, "item": { "@type": "WebApplication", "name": "Harmony: local AI co-producer for Suno prompts", "url": "https://harmony.sala.company", "image": "https://go.sala.company/img/harmony.jpg", "description": "Turns a rough song idea into titles, genre tags, lyric skeletons and exclude lists for Suno's Custom Mode.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 21, "item": { "@type": "WebApplication", "name": "Sala Radio: free internet radio with a fast station finder", "url": "https://radio.sala.company", "image": "https://go.sala.company/img/radio.jpg", "description": "Plays tens of thousands of free internet radio stations from Radio Browser, IPRD, SomaFM and community M3U lists. A Finder-style station picker narrows them by collection, country and genre so you reach any station in a few taps, or search worldwide by name. Checks which stations are on air, shows the song that is playing, reconnects dropped streams on its own, and keeps 18 presets, share links and the songs you heard in your browser.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 22, "item": { "@type": "WebApplication", "name": "Sala Video: free live TV you can send to your Apple TV", "url": "https://video.sala.company", "image": "https://go.sala.company/img/video.jpg", "description": "Plays M3U and IPTV playlists, starting with about 12,000 free public channels from iptv-org and Free-TV. A Finder-style channel picker narrows them by language, country and genre so you find a channel in a few taps. On iPhone, iPad and Mac Safari the AirPlay button sends a channel to an Apple TV, and any channel or playlist can be shared as a link or copied for VLC. Broken streams switch to a backup source on their own, and presets, ratings and history stay in your browser.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 23, "item": { "@type": "WebApplication", "name": "Artograph: a Spirograph in your browser", "url": "https://art.sala.company", "image": "https://go.sala.company/img/artograph.jpg", "description": "A gear-and-pen drawing toy in the spirit of the classic Spirograph: one-tap recipes, real ring and wheel tooth counts, pattern previews on every wheel, numbered pen holes, gel-pen colors, drag-to-crank drawing, rosettes, editable layers, gear clicks, PNG and SVG export and share links.", "applicationCategory": "DesignApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 24, "item": { "@type": "WebApplication", "name": "Secret Emoji Messenger", "url": "https://secret.sala.company", "image": "https://go.sala.company/img/secret.jpg", "description": "Hide secret text inside an emoji with Unicode steganography.", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 25, "item": { "@type": "VideoGame", "name": "Vibe Coded Tetris", "url": "https://tetris.sala.company", "image": "https://go.sala.company/img/tetris.jpg", "description": "Classic Tetris, vibe coded from the start.", "genre": "Puzzle", "applicationCategory": "GameApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 26, "item": { "@type": "WebSite", "name": "How AI Works", "url": "https://understand.sala.company", "image": "https://go.sala.company/img/understand.jpg", "description": "Plain-language explanations of AI, from rule-based systems to neural networks and large language models." } },
-                    { "@type": "ListItem", "position": 27, "item": { "@type": "WebSite", "name": "AI Tools Collection", "url": "https://ai.sala.company", "image": "https://go.sala.company/img/ai.jpg", "description": "A curated directory of AI websites and tools, sorted by what they do and whether they are free." } },
-                    { "@type": "ListItem", "position": 28, "item": { "@type": "WebApplication", "name": "iPod Classic Player", "url": "https://music.sala.company", "image": "https://go.sala.company/img/music.jpg", "description": "A browser-based iPod Classic MP3 player for your own music files.", "applicationCategory": "MultimediaApplication", "operatingSystem": "Any (web browser)", "isAccessibleForFree": true, "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" } } },
-                    { "@type": "ListItem", "position": 29, "item": { "@type": "Blog", "name": "Early Wake Up Club newsletter", "url": "https://mutawa.substack.com", "image": "https://go.sala.company/img/substack.jpg", "description": "A newsletter on technology, business and AI." } },
-                    { "@type": "ListItem", "position": 30, "item": { "@type": "OnlineStore", "name": "Sala Company Online Store", "url": "https://www.sala.company", "image": "https://go.sala.company/img/store.jpg", "description": "Ebooks from Sala Company: sci-fi thrillers, AI guides, business and children's books." } }
-                ]
+      "@type": "WebSite",
+      "@id": "https://go.sala.company/#website",
+      "name": "Sala Company",
+      "alternateName": "Sala Company",
+      "description": "Which chicken game is more fun to play? Try Claude’s game and ChatGPT Astra’s game, then explore more projects by Jamal Faisal Almutawa in Kuwait.",
+      "url": "https://go.sala.company/",
+      "inLanguage": "en",
+      "publisher": {
+        "@id": "https://go.sala.company/#org"
+      },
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": "https://go.sala.company/?q={search_term_string}",
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://go.sala.company/#webpage",
+      "url": "https://go.sala.company/",
+      "name": "The Chicken Test | Games and AI tools by Sala Company",
+      "isPartOf": {
+        "@id": "https://go.sala.company/#website"
+      },
+      "about": {
+        "@id": "https://go.sala.company/#org"
+      },
+      "primaryImageOfPage": "https://go.sala.company/img/astra.jpg",
+      "dateModified": "2026-12-12",
+      "mainEntity": {
+        "@id": "https://go.sala.company/#projects"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://go.sala.company/#org",
+      "name": "Sala Company",
+      "url": "https://www.sala.company/",
+      "logo": "https://go.sala.company/apple-touch-icon.png",
+      "sameAs": [
+        "https://mutawa.substack.com",
+        "https://github.com/jamalxcode"
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "@id": "https://go.sala.company/#projects",
+      "name": "Sala Company projects",
+      "numberOfItems": 25,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "item": {
+            "@type": "VideoGame",
+            "name": "Chicken Cross by Claude Opus 5.5",
+            "url": "https://chicken.sala.company/",
+            "image": "https://go.sala.company/img/claude.jpg",
+            "genre": "Arcade",
+            "isAccessibleForFree": true
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "item": {
+            "@type": "VideoGame",
+            "name": "Chicken Cross by ChatGPT GPT-6.3 Astra",
+            "url": "https://chickengpt.sala.company/",
+            "image": "https://go.sala.company/img/astra.jpg",
+            "genre": "Arcade",
+            "isAccessibleForFree": true
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "item": {
+            "@type": "VideoGame",
+            "name": "Yeti",
+            "url": "https://yeti.sala.company",
+            "image": "https://go.sala.company/img/yeti.jpg",
+            "description": "Climb the mountain and rescue a chick while a yeti throws snowballs at you.",
+            "genre": "Platformer",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
             }
-        ]
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "item": {
+            "@type": "VideoGame",
+            "name": "Sand Digger",
+            "url": "https://sand.sala.company",
+            "image": "https://go.sala.company/img/sand.jpg",
+            "description": "Dig through the dunes. Watch out for lizards and a cobra that spits venom.",
+            "genre": "Arcade",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "item": {
+            "@type": "VideoGame",
+            "name": "Heli Attack",
+            "url": "https://heliattack.sala.company",
+            "image": "https://go.sala.company/img/heli.jpg",
+            "description": "Fly through six caves and face the final helicopter boss.",
+            "genre": "Shooter",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "item": {
+            "@type": "VideoGame",
+            "name": "Rizq",
+            "url": "https://rizq.sala.company",
+            "image": "https://go.sala.company/img/rizq.jpg",
+            "description": "Can you build a camel herd and return home to Kuwait with 100,000 KD?",
+            "genre": "Roguelike",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "item": {
+            "@type": "VideoGame",
+            "name": "3D Rubik’s Cube",
+            "url": "https://cube.sala.company",
+            "image": "https://go.sala.company/img/cube.jpg",
+            "description": "Mix up the colours and solve the cube. Ask for a hint if you get stuck.",
+            "genre": "Puzzle",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "item": {
+            "@type": "VideoGame",
+            "name": "Breakout",
+            "url": "https://breakout.sala.company",
+            "image": "https://go.sala.company/img/breakout.jpg",
+            "description": "Break bricks and beat the bosses across 76 levels.",
+            "genre": "Arcade",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "item": {
+            "@type": "VideoGame",
+            "name": "Last Marine Standing",
+            "url": "https://last.sala.company",
+            "image": "https://go.sala.company/img/last.jpg",
+            "description": "Play 36 levels of a 1990s shooter on your computer. Your browser saves your progress.",
+            "genre": "First-person shooter",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "item": {
+            "@type": "VideoGame",
+            "name": "Galactic Defender",
+            "url": "https://galacticdefender.sala.company",
+            "image": "https://go.sala.company/img/galactic.jpg",
+            "description": "How many waves of enemy ships can you survive?",
+            "genre": "Shooter",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 11,
+          "item": {
+            "@type": "VideoGame",
+            "name": "Tetris",
+            "url": "https://tetris.sala.company",
+            "image": "https://go.sala.company/img/tetris.jpg",
+            "description": "Rotate the falling blocks and fill each row before the stack reaches the top.",
+            "genre": "Puzzle",
+            "applicationCategory": "GameApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 12,
+          "item": {
+            "@type": "WebApplication",
+            "name": "How does it work?",
+            "url": "https://how.sala.company",
+            "image": "https://go.sala.company/img/how.jpg",
+            "description": "See the parts of an object in a numbered drawing. Explore the free gallery in 17 languages.",
+            "applicationCategory": "EducationalApplication",
+            "operatingSystem": "Any (web browser)"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 13,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Scene to Story",
+            "url": "https://story.sala.company",
+            "image": "https://go.sala.company/img/story.jpg",
+            "description": "Turn one minute of video into a story, poem or screenplay in English, Arabic or another language.",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Any (web browser)"
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 14,
+          "item": {
+            "@type": "WebApplication",
+            "name": "WebAI",
+            "url": "https://webai.sala.company",
+            "image": "https://go.sala.company/img/webai.jpg",
+            "description": "Chat with an AI model that runs on your own device. Your messages stay there. Requires WebGPU.",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any (web browser with WebGPU)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 15,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Harmony",
+            "url": "https://harmony.sala.company",
+            "image": "https://go.sala.company/img/harmony.jpg",
+            "description": "Describe the song you have in mind and get a prompt you can use in Suno.",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 16,
+          "item": {
+            "@type": "WebSite",
+            "name": "How AI works",
+            "url": "https://understand.sala.company",
+            "image": "https://go.sala.company/img/understand.jpg",
+            "description": "Learn how computers recognise patterns and generate text, in plain English."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 17,
+          "item": {
+            "@type": "WebSite",
+            "name": "AI tools collection",
+            "url": "https://ai.sala.company",
+            "image": "https://go.sala.company/img/ai.jpg",
+            "description": "Find an AI tool for your next project and see which ones you can use for free."
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 18,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Sala Radio",
+            "url": "https://radio.sala.company",
+            "image": "https://go.sala.company/img/radio.jpg",
+            "description": "Listen to a station from home or discover music from another country.",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 19,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Sala Video",
+            "url": "https://video.sala.company",
+            "image": "https://go.sala.company/img/video.jpg",
+            "description": "Choose from 12,000 live TV channels. Watch in your browser or on Apple TV.",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 20,
+          "item": {
+            "@type": "WebApplication",
+            "name": "iPod Classic Player",
+            "url": "https://music.sala.company",
+            "image": "https://go.sala.company/img/music.jpg",
+            "description": "Remember the click wheel? Use it to play your own MP3s.",
+            "applicationCategory": "MultimediaApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 21,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Artograph",
+            "url": "https://art.sala.company",
+            "image": "https://go.sala.company/img/artograph.jpg",
+            "description": "Turn a small wheel inside a ring to draw colourful patterns. Save or share your design.",
+            "applicationCategory": "DesignApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 22,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Secret Emoji Messenger",
+            "url": "https://secret.sala.company",
+            "image": "https://go.sala.company/img/secret.jpg",
+            "description": "Hide a message inside one emoji. Send it to a friend and see if they can find it.",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 23,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Sala News",
+            "url": "https://news.sala.company",
+            "image": "https://go.sala.company/img/news.jpg",
+            "description": "Read the latest headlines from around 95 sources. See when several report the same story.",
+            "applicationCategory": "NewsApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 24,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Market overview",
+            "url": "https://heat.sala.company/rates/",
+            "image": "https://go.sala.company/img/rates.jpg",
+            "description": "Compare interest rates and government bond yields across countries.",
+            "applicationCategory": "FinanceApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        },
+        {
+          "@type": "ListItem",
+          "position": 25,
+          "item": {
+            "@type": "WebApplication",
+            "name": "Flattery",
+            "url": "https://flattery.sala.company",
+            "image": "https://go.sala.company/img/flattery.jpg",
+            "description": "Find free alternatives to popular software and see how people rate them.",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Any (web browser)",
+            "isAccessibleForFree": true,
+            "offers": {
+              "@type": "Offer",
+              "price": "0",
+              "priceCurrency": "USD"
+            }
+          }
+        }
+      ]
     }
-    </script>
-
-    <style>
-        @font-face {
-            font-family: 'Inter';
-            src: url('/fonts/inter-latin.woff2') format('woff2');
-            font-weight: 100 900;
-            font-display: swap;
-        }
-
-        /* ── Reset ─────────────────────────────────────────────── */
-        *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
-
-        /* ── Tokens: light by default, dark from the system or the ◐ button ── */
-        :root {
-            --bg:          #f5f4f0;
-            --bar:         rgba(245,244,240,.9);
-            --surface:     #ffffff;
-            --surface-2:   #f0eee8;
-            --border:      #e4e2db;
-            --border-2:    #d6d3ca;
-            --text:        #16151a;
-            --text-muted:  #4a4851;   /* 8.6:1 on white */
-            --accent:      #4f46e5;   /* 6.3:1 on white */
-            --accent-ink:  #ffffff;
-            --accent-soft: #e8e6fd;
-            --ink:         #16151a;   /* dark buttons and the News card */
-            --ink-text:    #ffffff;
-            --new-bg:      #ffffff;
-            --new-ink:     #16151a;
-            --beta-bg:     #fef3c7;
-            --beta-ink:    #92400e;
-            --shadow:      0 1px 2px rgba(22,21,26,.05);
-            --shadow-h:    0 16px 32px -14px rgba(22,21,26,.3);
-            --c-live:      #d33a2c;
-            --c-games:     #e07a1f;
-            --c-ai:        #7c3aed;
-            --c-watch:     #0e8a8c;
-            --c-create:    #c2367a;
-            --up:          #0f7a3a;   /* 5.4:1 on white */
-            --down:        #c0262d;   /* 5.6:1 on white */
-        }
-        @media (prefers-color-scheme: dark) {
-            :root:not([data-theme="light"]) {
-                --bg:          #0f0f13;
-                --bar:         rgba(15,15,19,.88);
-                --surface:     #18181e;
-                --surface-2:   #22222a;
-                --border:      #2b2b35;
-                --border-2:    #3a3a46;
-                --text:        #ececf1;
-                --text-muted:  #a9a8b4;   /* 7.4:1 on the card */
-                --accent:      #8b93fa;
-                --accent-ink:  #0b0d12;
-                --accent-soft: #25264a;
-                --ink:         #ececf1;
-                --ink-text:    #0f0f13;
-                --new-bg:      #ececf1;
-                --new-ink:     #0f0f13;
-                --beta-bg:     #3b2f0b;
-                --beta-ink:    #fde68a;
-                --shadow:      0 1px 2px rgba(0,0,0,.4);
-                --shadow-h:    0 16px 32px -12px rgba(0,0,0,.7);
-                --c-live:      #f26b5e;
-                --up:          #4ade80;
-                --down:        #f87171;
-                --c-games:     #f5a050;
-                --c-ai:        #a98bf7;
-                --c-watch:     #3fc1c3;
-                --c-create:    #ec6aa6;
-            }
-        }
-        :root[data-theme="dark"] {
-            --bg:          #0f0f13;
-            --bar:         rgba(15,15,19,.88);
-            --surface:     #18181e;
-            --surface-2:   #22222a;
-            --border:      #2b2b35;
-            --border-2:    #3a3a46;
-            --text:        #ececf1;
-            --text-muted:  #a9a8b4;
-            --accent:      #8b93fa;
-            --accent-ink:  #0b0d12;
-            --accent-soft: #25264a;
-            --ink:         #ececf1;
-            --ink-text:    #0f0f13;
-            --new-bg:      #ececf1;
-            --new-ink:     #0f0f13;
-            --beta-bg:     #3b2f0b;
-            --beta-ink:    #fde68a;
-            --shadow:      0 1px 2px rgba(0,0,0,.4);
-            --shadow-h:    0 16px 32px -12px rgba(0,0,0,.7);
-            --c-live:      #f26b5e;
-            --up:          #4ade80;
-            --down:        #f87171;
-            --c-games:     #f5a050;
-            --c-ai:        #a98bf7;
-            --c-watch:     #3fc1c3;
-            --c-create:    #ec6aa6;
-            color-scheme: dark;
-        }
-        :root[data-theme="light"] { color-scheme: light; }
-
-        /* ── Base ─────────────────────────────────────────────── */
-        body {
-            font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
-            background: var(--bg);
-            color: var(--text);
-            line-height: 1.55;
-            -webkit-font-smoothing: antialiased;
-        }
-        a { color: var(--accent); }
-        img { display: block; max-width: 100%; }
-        .wrap { max-width: 1240px; margin: 0 auto; padding: 0 32px; }
-        :focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-        [hidden] { display: none !important; }
-        .sr-only {
-            position: absolute; width: 1px; height: 1px;
-            padding: 0; margin: -1px; overflow: hidden;
-            clip: rect(0,0,0,0); white-space: nowrap; border: 0;
-        }
-        .section-title { font-size: 1.4rem; font-weight: 800; letter-spacing: -0.02em; }
-        .pulse { width: 9px; height: 9px; border-radius: 50%; background: var(--c-live); flex: none; animation: pulse 1.6s ease-in-out infinite; }
-        @keyframes pulse { 50% { opacity: .3; } }
-
-        /* ── Top bar: brand, search, Surprise me, theme. Sticks while scrolling ── */
-        .topbar {
-            position: sticky; top: 0; z-index: 20;
-            background: var(--bar);
-            -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px);
-            border-bottom: 1px solid var(--border);
-        }
-        .topbar .wrap { display: flex; align-items: center; gap: 14px; padding-top: 12px; padding-bottom: 12px; }
-        .brand { display: flex; align-items: center; gap: 10px; text-decoration: none; color: inherit; font-weight: 800; font-size: 1.15rem; letter-spacing: -0.02em; white-space: nowrap; }
-        .brand svg { width: 36px; height: 36px; flex: none; }
-        .search-wrap { position: relative; flex: 1 1 240px; max-width: 460px; margin-left: 12px; }
-        .search-wrap svg {
-            position: absolute; left: 15px; top: 50%; transform: translateY(-50%);
-            width: 17px; height: 17px;
-            stroke: var(--text-muted); fill: none; stroke-width: 2; stroke-linecap: round;
-            pointer-events: none;
-        }
-        #search {
-            width: 100%; height: 44px;
-            padding: 0 16px 0 42px;
-            border-radius: 999px;
-            border: 1px solid var(--border-2);
-            background: var(--surface);
-            color: var(--text);
-            font: inherit; font-size: 0.95rem;
-        }
-        #search::placeholder { color: var(--text-muted); }
-        #search:focus { outline: none; border-color: var(--accent); box-shadow: 0 0 0 3px var(--accent-soft); }
-        .bar-btn {
-            display: inline-flex; align-items: center; gap: 8px;
-            height: 44px; padding: 0 18px;
-            border-radius: 999px;
-            border: 1px solid var(--border-2);
-            background: var(--surface); color: var(--text);
-            font: inherit; font-size: 0.88rem; font-weight: 600;
-            cursor: pointer; white-space: nowrap;
-        }
-        .bar-btn:hover { background: var(--surface-2); }
-        .bar-btn svg { width: 16px; height: 16px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; stroke-linejoin: round; }
-        .bar-btn.dark { background: var(--ink); border-color: var(--ink); color: var(--ink-text); margin-left: auto; }
-        .bar-btn.dark:hover { filter: brightness(1.15); }
-
-        /* ── Hero: headline on the left, featured carousel on the right ── */
-        .hero { display: grid; grid-template-columns: minmax(0,5fr) minmax(0,7fr); gap: 48px; align-items: center; padding: 56px 0 44px; }
-        .hero-copy { display: flex; flex-direction: column; gap: 22px; }
-        .pills { display: flex; flex-wrap: wrap; gap: 8px; }
-        .pill { font-size: 0.82rem; font-weight: 600; padding: 6px 12px; border-radius: 999px; background: var(--surface); border: 1px solid var(--border-2); color: var(--text-muted); }
-        .pill.accent { background: var(--accent-soft); border-color: transparent; color: var(--accent); }
-        h1 { font-size: clamp(2.3rem, 4.4vw, 3.7rem); line-height: 1.03; letter-spacing: -0.04em; font-weight: 800; }
-        h1 em { font-style: normal; color: var(--accent); }
-        .lede { font-size: 1.1rem; color: var(--text-muted); max-width: 470px; }
-        .cta { display: flex; flex-wrap: wrap; gap: 12px; }
-        .cta a {
-            display: inline-flex; align-items: center; gap: 9px;
-            height: 48px; padding: 0 22px; border-radius: 12px;
-            font-weight: 700; text-decoration: none;
-        }
-        .cta .primary { background: var(--accent); color: var(--accent-ink); }
-        .cta .primary:hover { filter: brightness(1.08); }
-        .cta .secondary { background: var(--surface); border: 1px solid var(--border-2); color: var(--text); }
-        .cta .secondary:hover { background: var(--surface-2); }
-
-        .carousel { position: relative; }
-        .slides { position: relative; aspect-ratio: 16 / 10; border-radius: 22px; overflow: hidden; background: #16151a; box-shadow: 0 30px 60px -30px rgba(22,21,26,.55); }
-        .slide { position: absolute; inset: 0; color: #fff; text-decoration: none; opacity: 0; transition: opacity .5s ease; }
-        .slide.on { opacity: 1; z-index: 1; }
-        .slide img { width: 100%; height: 100%; object-fit: cover; transition: transform 6s ease; }
-        .slide.on img { transform: scale(1.04); }
-        .slide::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, rgba(0,0,0,0) 40%, rgba(10,10,14,.9) 100%); }
-        .slide-text { position: absolute; left: 24px; right: 24px; bottom: 22px; z-index: 1; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
-        .kicker { font-size: 0.72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; padding: 5px 10px; border-radius: 999px; background: var(--k); color: #fff; }
-        .slide-name { font-size: clamp(1.6rem, 2.6vw, 2.2rem); font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
-        .slide-pitch { font-size: 1rem; color: #e9e8ee; max-width: 540px; }
-        .carousel-nav { display: flex; align-items: center; justify-content: space-between; margin-top: 14px; }
-        .dots { display: flex; gap: 8px; }
-        .dot { width: 8px; height: 8px; border-radius: 999px; border: 0; padding: 0; background: var(--border-2); cursor: pointer; transition: width .25s, background .25s; }
-        .dot[aria-current="true"] { width: 28px; background: var(--text); }
-        .arrows { display: flex; gap: 8px; }
-        .arrow { width: 44px; height: 44px; border-radius: 999px; border: 1px solid var(--border-2); background: var(--surface); color: var(--text); cursor: pointer; display: grid; place-items: center; }
-        .arrow:hover { background: var(--surface-2); }
-        .arrow svg { width: 18px; height: 18px; stroke: currentColor; fill: none; stroke-width: 2; stroke-linecap: round; }
-
-        /* ── Just added: built from each card's data-added date ── */
-        .fresh { padding-bottom: 44px; }
-        .row-head { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
-        .shelf { list-style: none; display: flex; gap: 14px; overflow-x: auto; padding: 2px 2px 10px; scroll-snap-type: x proximity; scrollbar-width: thin; }
-        .shelf li { flex: 0 0 172px; scroll-snap-align: start; }
-        .shelf a { display: block; height: 100%; text-decoration: none; color: inherit; background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; transition: transform .15s, box-shadow .15s; }
-        .shelf a:hover { transform: translateY(-3px); box-shadow: var(--shadow-h); }
-        .shelf img { width: 100%; aspect-ratio: 1 / 1; object-fit: cover; background: var(--surface-2); }
-        .shelf span { display: block; padding: 0 12px; }
-        .shelf .name { font-weight: 700; font-size: 0.92rem; padding-top: 10px; }
-        .shelf .meta { font-size: 0.78rem; color: var(--text-muted); padding-bottom: 12px; }
-
-        /* ── Filters ──────────────────────────────────────────── */
-        .filters-row { display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 14px; margin-bottom: 4px; }
-        .filters { display: flex; flex-wrap: wrap; gap: 8px; }
-        .filter {
-            display: inline-flex; align-items: center; gap: 8px;
-            height: 40px; padding: 0 15px;
-            border-radius: 999px;
-            border: 1px solid var(--border-2);
-            background: var(--surface); color: var(--text);
-            font: inherit; font-size: 0.88rem; font-weight: 600;
-            cursor: pointer;
-        }
-        .filter:hover { border-color: var(--text); }
-        .filter::before { content: ''; width: 8px; height: 8px; border-radius: 50%; background: var(--c, var(--text)); }
-        .filter .n { font-weight: 500; opacity: .65; }
-        .filter[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--ink-text); }
-        .filter[aria-pressed="true"]::before { background: var(--c, var(--ink-text)); }
-        .filter[data-filter="all"] { --c: currentColor; }
-
-        /* ── Sections ─────────────────────────────────────────── */
-        #live   { --c: var(--c-live); }
-        #games  { --c: var(--c-games); }
-        #ai     { --c: var(--c-ai); }
-        #watch  { --c: var(--c-watch); }
-        #create { --c: var(--c-create); }
-        .filter[data-filter="live"]   { --c: var(--c-live); }
-        .filter[data-filter="games"]  { --c: var(--c-games); }
-        .filter[data-filter="ai"]     { --c: var(--c-ai); }
-        .filter[data-filter="watch"]  { --c: var(--c-watch); }
-        .filter[data-filter="create"] { --c: var(--c-create); }
-
-        .group { margin-top: 36px; }
-        .group-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: 4px 14px; margin-bottom: 14px; }
-        .group-head h2 { display: flex; align-items: center; gap: 10px; font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; }
-        .group-head h2::before { content: ''; width: 10px; height: 10px; border-radius: 50%; background: var(--c); }
-        #live .group-head h2::before { animation: pulse 1.6s ease-in-out infinite; }
-        .group-head p { color: var(--text-muted); font-size: 0.92rem; }
-
-        .grid { list-style: none; display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 20px; }
-        .grid.wide { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-
-        /* ── Cards: the whole card is one link (the title), with any extra links raised above it ── */
-        .card {
-            position: relative; height: 100%;
-            display: flex; flex-direction: column;
-            background: var(--surface);
-            border: 1px solid var(--border);
-            border-radius: 18px;
-            overflow: hidden;
-            box-shadow: var(--shadow);
-            transition: box-shadow .2s, transform .2s;
-        }
-        .card:hover { box-shadow: var(--shadow-h); transform: translateY(-3px); }
-        .card:focus-within { outline: 2px solid var(--accent); outline-offset: 2px; }
-        .shot-wrap { position: relative; }
-        .shot { width: 100%; height: auto; aspect-ratio: 16 / 10; object-fit: cover; object-position: top center; background: var(--surface-2); }
-        .wide .shot { aspect-ratio: 16 / 7; }
-        .shot-wrap .badge-new { position: absolute; top: 10px; left: 10px; z-index: 1; }
-        /* Hover-to-play: a muted 4-second loop over the screenshot, added by the script on hover or keyboard focus */
-        .shot-wrap .preview { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: top center; opacity: 0; transition: opacity .25s ease; pointer-events: none; }
-        .shot-wrap .preview.on { opacity: 1; }
-        .play-hint { position: absolute; right: 10px; bottom: 10px; z-index: 1; display: inline-flex; align-items: center; gap: 5px; padding: 4px 9px 4px 7px; border-radius: 999px; background: rgba(10,10,14,.72); color: #fff; font-size: 0.7rem; font-weight: 700; letter-spacing: .02em; pointer-events: none; transition: opacity .2s; }
-        .play-hint svg { width: 10px; height: 10px; fill: currentColor; }
-        .card:hover .play-hint, .card:focus-within .play-hint { opacity: 0; }
-
-        .card-body { display: flex; flex-direction: column; gap: 6px; padding: 14px 16px 16px; flex: 1; }
-        .card-title-row { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 8px; }
-        .card h3 { font-size: 1.08rem; font-weight: 800; line-height: 1.25; letter-spacing: -0.015em; }
-        .wide .card h3 { font-size: 1.4rem; }
-        .card h3 a { color: inherit; text-decoration: none; }
-        .card h3 a::after { content: ''; position: absolute; inset: 0; z-index: 1; }
-        .card h3 a:focus-visible { outline: none; }
-        .card p { color: var(--text-muted); font-size: 0.92rem; line-height: 1.45; }
-
-        .tags { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 8px; }
-        .tags li { font-size: 0.75rem; font-weight: 600; padding: 3px 8px; border-radius: 6px; background: var(--surface-2); color: var(--text-muted); }
-
-        .badge { font-size: 0.66rem; font-weight: 800; letter-spacing: .07em; text-transform: uppercase; padding: 3px 8px; border-radius: 6px; white-space: nowrap; }
-        .badge-new  { background: var(--new-bg); color: var(--new-ink); box-shadow: 0 1px 3px rgba(0,0,0,.25); }
-        .badge-updated { background: var(--accent); color: var(--accent-ink); box-shadow: 0 1px 3px rgba(0,0,0,.25); }
-        .shot-wrap .badge-updated { position: absolute; top: 10px; left: 10px; z-index: 1; }
-        .badge-beta { background: var(--beta-bg); color: var(--beta-ink); }
-        .badge-live { background: var(--c-live); color: #fff; }
-
-        /* Live cards: News on dark ink with the top breaking story, Heat with its markets */
-        .card.news { background: #16151a; }
-        .card.news h3, .card.news .breaking { color: #fff; }
-        .card.news p { color: #b9b7c2; }
-        .breaking { display: flex; gap: 10px; align-items: flex-start; background: #26252c; border-radius: 10px; padding: 12px 14px; font-size: 0.98rem; font-weight: 600; line-height: 1.4; color: #fff; }
-        .breaking .pulse { margin-top: 6px; }
-        .breaking small { display: block; font-weight: 500; font-size: 0.78rem; color: #b9b7c2; margin-top: 3px; }
-        .sublinks { position: relative; z-index: 2; display: flex; flex-wrap: wrap; gap: 6px; }
-        .sublinks a { font-size: 0.82rem; font-weight: 600; text-decoration: none; color: var(--text); padding: 5px 11px; border-radius: 999px; background: var(--surface-2); }
-        .sublinks a:hover { background: var(--accent-soft); color: var(--accent); }
-
-        #no-results { display: none; text-align: center; color: var(--text-muted); padding: 48px 16px; font-size: 1.05rem; }
-
-        /* ── Footer cards: newsletter, store, about ──────────── */
-        .extras { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 20px; margin-top: 72px; }
-        .extra { display: flex; flex-direction: column; gap: 10px; padding: 26px; border-radius: 20px; background: var(--surface); border: 1px solid var(--border); }
-        .extra h2 { font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; }
-        .extra p { color: var(--text-muted); font-size: 0.95rem; }
-        .extra ul { list-style: none; display: flex; flex-direction: column; gap: 4px; font-size: 0.9rem; }
-        .extra a { font-weight: 600; text-decoration: none; }
-        .extra a:hover { text-decoration: underline; }
-        .extra .go { margin-top: auto; padding-top: 6px; }
-        .extra.feature { background: #4f46e5; border-color: #4f46e5; color: #fff; }
-        .extra.feature p { color: #e4e2ff; }
-        .extra.feature a { color: #fff; }
-        .extra.feature .go a { display: inline-flex; align-items: center; height: 44px; padding: 0 18px; border-radius: 10px; background: #fff; color: #3f35c9; }
-        .extra.feature .go a:hover { text-decoration: none; filter: brightness(.95); }
-
-        /* ── About / FAQ ──────────────────────────────────────── */
-        .about { max-width: 760px; margin: 64px 0 56px; color: var(--text-muted); }
-        .about h2 { color: var(--text); font-size: 1.3rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 10px; }
-        .about h3 { color: var(--text); font-size: 1rem; margin: 20px 0 4px; }
-        .about p  { margin-bottom: 8px; }
-        .about a  { text-decoration: none; font-weight: 600; }
-        .about a:hover { text-decoration: underline; }
-
-        /* ── Live strip: the top headline from Sala News and a few prices from Heat, refreshed while the page is open ── */
-        .live-strip { display: flex; align-items: stretch; gap: 0; margin: 0 0 40px; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow); overflow: hidden; }
-        .ls-news { flex: 1 1 auto; min-width: 0; display: flex; align-items: center; gap: 14px; padding: 14px 18px; color: inherit; text-decoration: none; }
-        .ls-news:hover .ls-head { text-decoration: underline; }
-        .ls-tag { flex: none; display: inline-flex; align-items: center; gap: 7px; font-size: 0.72rem; font-weight: 800; letter-spacing: .08em; text-transform: uppercase; color: var(--c-live); }
-        .ls-text { min-width: 0; display: flex; flex-direction: column; }
-        .ls-head { font-weight: 700; font-size: 0.98rem; line-height: 1.35; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-        .ls-meta { font-size: 0.78rem; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-        .ls-prices { flex: none; list-style: none; display: flex; border-left: 1px solid var(--border); }
-        .ls-prices li { display: flex; }
-        .ls-prices li + li { border-left: 1px solid var(--border); }
-        .ls-prices a { display: flex; flex-direction: column; justify-content: center; gap: 1px; min-width: 104px; padding: 10px 16px; color: inherit; text-decoration: none; font-variant-numeric: tabular-nums; }
-        .ls-prices a:hover { background: var(--surface-2); }
-        .ls-sym { font-size: 0.74rem; font-weight: 700; color: var(--text-muted); }
-        .ls-px { font-weight: 800; font-size: 0.96rem; letter-spacing: -0.01em; }
-        .ls-chg { font-size: 0.78rem; font-weight: 700; }
-        .ls-chg.up { color: var(--up); }
-        .ls-chg.down { color: var(--down); }
-        .ls-chg.flat { color: var(--text-muted); }
-        .ls-prices .tick { animation: tick 1.2s ease-out; }
-        @keyframes tick { from { background: var(--accent-soft); } to { background: transparent; } }
-
-        /* ── More: smaller cards for older and simpler pieces ── */
-        .grid.mini { grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 14px; }
-        .mini .card { flex-direction: row; align-items: stretch; }
-        .mini .shot-wrap { flex: 0 0 120px; aspect-ratio: auto; border-bottom: 0; border-right: 1px solid var(--border); }
-        .mini .shot { height: 100%; min-height: 76px; aspect-ratio: auto; }
-        .mini .card-body { padding: 12px 14px; gap: 2px; justify-content: center; }
-        .mini .card h3 { font-size: 0.98rem; }
-        .mini .card p { font-size: 0.86rem; }
-        .mini .tags, .mini .badge { display: none; }
-
-        /* ── About and FAQ: questions fold open ── */
-        .about ul { margin: 6px 0 8px 18px; }
-        .about li { margin-bottom: 4px; }
-        .about details { border-top: 1px solid var(--border); }
-        .about details:last-of-type { border-bottom: 1px solid var(--border); }
-        .about summary { list-style: none; cursor: pointer; display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 0; }
-        .about summary::-webkit-details-marker { display: none; }
-        .about summary::after { content: '+'; flex: none; font-size: 1.3rem; font-weight: 400; line-height: 1; color: var(--text-muted); }
-        .about details[open] summary::after { content: '−'; }
-        .about summary h3 { margin: 0; }
-        .about details p { padding-bottom: 14px; }
-        .faq-title { margin-top: 32px; }
-
-        /* ── Your apps, what's new, next to try ── */
-        .row-head .row-meta { font-size: 0.86rem; color: var(--text-muted); display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; }
-        .link-btn { font: inherit; font-weight: 600; color: var(--accent); background: none; border: 0; padding: 0; cursor: pointer; text-decoration: none; }
-        .link-btn:hover { text-decoration: underline; }
-        .row-sub { color: var(--text-muted); margin: -6px 0 0; font-size: 0.95rem; }
-        .next-up { margin-top: 4px; display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 8px; font-size: 0.95rem; color: var(--text-muted); }
-        .next-up a { font-weight: 700; text-decoration: none; }
-        .next-up a:hover { text-decoration: underline; }
-        .shelf .meta.pinned { color: var(--accent); font-weight: 600; }
-
-        /* Pin: a star on every card's screenshot, above the card link */
-        .pin { position: absolute; top: 8px; right: 8px; z-index: 2; width: 32px; height: 32px; border-radius: 999px; border: 0; padding: 0; display: grid; place-items: center; background: rgba(10,10,14,.62); color: #fff; cursor: pointer; opacity: 0; transition: opacity .15s, background .15s; }
-        .pin svg { width: 16px; height: 16px; fill: none; stroke: currentColor; stroke-width: 2; stroke-linejoin: round; }
-        .pin[aria-pressed="true"] { background: var(--accent); opacity: 1; }
-        .pin[aria-pressed="true"] svg { fill: currentColor; }
-        .card:hover .pin, .card:focus-within .pin, .pin:focus-visible { opacity: 1; }
-        @media (hover: none) { .pin { opacity: .9; width: 30px; height: 30px; } }
-        .mini .pin { top: 6px; right: auto; left: 6px; width: 26px; height: 26px; }
-        .mini .pin svg { width: 13px; height: 13px; }
-
-        /* Empty search: ways forward instead of a dead end */
-        #no-results .nr-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 8px; margin-top: 14px; }
-        #no-results .nr-actions button, #no-results .nr-actions a { font: inherit; font-size: 0.9rem; font-weight: 600; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--border-2); background: var(--surface); color: var(--text); cursor: pointer; text-decoration: none; }
-        #no-results .nr-actions button:hover, #no-results .nr-actions a:hover { background: var(--surface-2); }
-
-        /* Get updates dialog */
-        .follow-dialog { margin: auto; width: min(460px, calc(100% - 32px)); border: 1px solid var(--border); border-radius: 20px; padding: 24px; background: var(--surface); color: var(--text); box-shadow: 0 30px 60px -20px rgba(0,0,0,.45); }
-        .follow-dialog::backdrop { background: rgba(10,10,14,.5); }
-        .follow-dialog h2 { font-size: 1.25rem; font-weight: 800; letter-spacing: -0.02em; margin-bottom: 6px; }
-        .follow-dialog p { color: var(--text-muted); font-size: 0.93rem; }
-        .follow-opts { display: grid; gap: 10px; margin: 16px 0; }
-        .follow-opt { display: flex; flex-direction: column; gap: 2px; padding: 14px 16px; border: 1px solid var(--border-2); border-radius: 14px; color: inherit; text-decoration: none; }
-        .follow-opt:hover { border-color: var(--accent); background: var(--accent-soft); }
-        .follow-opt b { font-size: 1rem; }
-        .follow-opt span { font-size: 0.86rem; color: var(--text-muted); }
-        .follow-dialog .small { font-size: 0.82rem; }
-        .follow-dialog .done { margin-top: 16px; font: inherit; font-weight: 700; height: 42px; padding: 0 20px; border-radius: 999px; border: 0; background: var(--ink); color: var(--ink-text); cursor: pointer; }
-
-        footer {
-            padding: 28px 0 40px;
-            border-top: 1px solid var(--border);
-            color: var(--text-muted);
-            font-size: 0.88rem;
-            display: flex; flex-wrap: wrap; gap: 8px 24px; justify-content: space-between;
-        }
-        footer a { text-decoration: none; font-weight: 600; }
-        footer a:hover { text-decoration: underline; }
-
-        /* ── Tablets and phones ───────────────────────────────── */
-        @media (max-width: 900px) {
-            .hero { grid-template-columns: 1fr; gap: 28px; padding-top: 32px; }
-            .grid.wide { grid-template-columns: 1fr; }
-            .live-strip { flex-direction: column; }
-            .ls-prices { border-left: 0; border-top: 1px solid var(--border); overflow-x: auto; scrollbar-width: none; }
-            .ls-prices li { flex: 1 0 auto; }
-            .ls-head { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; }
-        }
-        @media (max-width: 640px) {
-            .wrap { padding: 0 16px; }
-            .topbar .wrap { flex-wrap: wrap; gap: 10px; }
-            .search-wrap { order: 3; flex-basis: 100%; max-width: none; margin-left: 0; }
-            .brand { font-size: 1.05rem; }
-            .bar-btn { height: 40px; padding: 0 14px; }
-            .bar-btn .label { display: none; }
-            .lede { font-size: 1rem; }
-            .hero { gap: 20px; padding: 20px 0 28px; }
-            .hero-copy { gap: 14px; }
-            h1 { font-size: 2.05rem; }
-            .lede-more, .pill:not(.accent) { display: none; }
-            .cta { flex-wrap: nowrap; gap: 10px; }
-            .cta a { flex: 1; justify-content: center; height: 46px; padding: 0 12px; font-size: 0.92rem; }
-            .filters { flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 2px 16px; }
-            .filters .filter { flex: none; }
-            .live-strip { margin-bottom: 28px; }
-            .ls-news { padding: 12px 14px; }
-            .ls-prices a { min-width: 92px; padding: 9px 12px; }
-            .grid.mini { grid-template-columns: 1fr; }
-            .row-head { flex-wrap: wrap; align-items: center; }
-            .row-head .section-title { font-size: 1.2rem; }
-            .mini .shot-wrap { flex-basis: 104px; }
-            .slide-text { left: 16px; right: 16px; bottom: 14px; }
-            .slide-pitch { display: none; }
-            .grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
-            .card-body { padding: 10px 12px 12px; }
-            .card h3 { font-size: 0.98rem; }
-            .card p { font-size: 0.84rem; }
-            .tags li:nth-child(n+2) { display: none; }
-            .shelf li { flex-basis: 140px; }
-        }
-
-        @media (prefers-reduced-motion: reduce) {
-            .card, .shelf a, .slide, .slide img { transition: none; }
-            .card:hover, .shelf a:hover { transform: none; }
-            .slide.on img { transform: none; }
-            .pulse, #live .group-head h2::before, .ls-prices .tick { animation: none; }
-        }
-    </style>
+  ]
+}</script>
+<style>
+@font-face{font-family:Inter;src:url("fonts/inter-latin.woff2") format("woff2");font-weight:100 900;font-display:swap}
+@font-face{font-family:Anton;src:url("fonts/anton.woff2") format("woff2");font-weight:400;font-display:swap}
+* {box-sizing:border-box;margin:0;padding:0}
+[hidden]{display:none!important}
+:root{--ink:#15151b;--text:#181820;--soft:#50515a;--body:#fff;--line:#dcdce1;--wash:#f5f5f6;--sun:#ffda41;--blue:#2754bd;--gap:clamp(16px,2.5vw,34px)}
+body{font:1rem/1.52 Inter,Arial,sans-serif;color:var(--text);background:var(--body);-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}
+button,input{font:inherit;color:inherit}
+button{background:none;border:none;cursor:pointer}
+ul{list-style:none}
+:focus-visible{outline:3px solid var(--blue);outline-offset:4px}
+img,video{max-width:100%;display:block}
+h1,h2,h3{letter-spacing:-.04em;line-height:1.15;font-weight:780}
+p{text-wrap:pretty}
+.wrap{width:min(88%,1160px);margin-inline:auto}
+section[id],#matches{scroll-margin-top:90px}
+.top{background:var(--body);position:sticky;z-index:8;top:0;border-bottom:1px solid var(--line)}
+.top .wrap,.brand,.top nav,.search{display:flex;align-items:center}
+.top .wrap{min-height:74px;gap:25px;justify-content:space-between}
+.brand{gap:10px;font-size:1.3rem;letter-spacing:-.055em;font-weight:820;white-space:nowrap}
+.top nav{gap:clamp(16px,2.2vw,32px);font-size:.92rem;font-weight:590}
+.top nav a{padding:10px 0;white-space:nowrap}
+.top nav a:hover,.links a:hover,.text-link:hover{color:var(--blue);text-decoration:underline;text-underline-offset:4px}
+.search{background:var(--wash);border:1px solid var(--line);border-radius:9px;color:var(--soft);padding:0 10px 0 13px;gap:9px;width:210px;min-width:140px;height:40px}
+.search input{background:none;outline:none;border:none;width:100%;min-width:0;color:var(--text);font-size:.89rem}
+.search input::placeholder{color:var(--soft);opacity:1}
+.search svg{flex:none;width:17px;stroke:currentColor;stroke-width:2;fill:none;stroke-linecap:round}
+.search:focus-within{box-shadow:0 0 0 2px var(--blue)}
+kbd{font:500 .8rem Inter,sans-serif;color:var(--soft);border:1px solid var(--line);background:var(--body);border-radius:4px;text-align:center;padding:2px 6px}
+.search:focus-within kbd{display:none}
+.banner{background:linear-gradient(110deg,#ffe46a 0%,#ffdb43 65%,#ffcf35 100%);color:var(--ink);overflow:hidden}
+.banner .wrap{position:relative}
+.story{position:relative;z-index:1;padding:clamp(30px,3vw,44px) 0 clamp(30px,3vw,44px);width:62%}
+.byline{display:flex;gap:13px;align-items:center;font-size:.88rem;line-height:1.3;font-weight:540}
+.byline span:first-child{font-size:.78rem;text-transform:uppercase;font-weight:820;letter-spacing:.11em}
+.byline span+span{border-left:1px solid #9f7d19;padding-left:13px}
+h1,.versus{font-family:Anton,Impact,sans-serif;letter-spacing:-.016em;text-transform:uppercase;font-weight:400}
+h1{font-size:clamp(3.7rem,7.85vw,6.55rem);line-height:1.1;margin:16px 0 15px}
+.story p{font-size:clamp(1.05rem,1.5vw,1.25rem);max-width:29.3em;letter-spacing:-.018em;line-height:1.5}
+.story strong{font-weight:735}
+.landscape{position:absolute;bottom:0;left:39%;height:96%;width:auto;max-width:none;pointer-events:none}
+.road{height:20px;background:linear-gradient(to right,#ffedb5 0 42px,transparent 42px 80px) center / 80px 3px repeat-x,#292635;border-top:3px solid #191921;border-bottom:3px solid #191921}
+.match{--pic:clamp(205px,19.2vw,254px);display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);position:relative;margin-block:clamp(26px,2.6vw,36px) 0}
+.game a{display:block}
+.game .still{overflow:hidden;border-radius:14px;background:var(--wash);position:relative}
+.still img{width:100%;object-fit:cover;object-position:center 51%;height:var(--pic)}
+.astra img{object-position:center 59%}
+.versus{position:absolute;top:calc(var(--pic)/2);left:50%;transform:translate(-50%,-50%) rotate(-9deg);display:grid;place-items:center;background:var(--sun);width:66px;height:66px;border:4px solid var(--ink);box-shadow:-2px 3px 0 var(--ink);border-radius:50%;color:var(--ink);font-size:2rem;pointer-events:none}
+.game-row{display:flex;align-items:center;justify-content:space-between;gap:10px;margin:18px 0 11px}
+.game h2{font-size:clamp(1.3rem,2.1vw,1.75rem)}
+.game h2 span{font-weight:535;letter-spacing:-.045em}
+.game p{font-size:1.02rem;line-height:1.55;color:var(--soft);max-width:33em;letter-spacing:-.006em}
+.play{display:flex;align-items:center;justify-content:center;gap:9px;flex:none;background:var(--text);color:var(--body);border-radius:9px;min-height:46px;font-size:.94rem;padding:10px 18px;font-weight:680;letter-spacing:-.01em;line-height:1.25}
+.play svg{width:15px;fill:var(--sun)}
+.game a:hover .play,.game a:focus-visible .play{background:var(--sun);color:var(--ink)}
+.game a:hover .play svg,.game a:focus-visible .play svg{fill:var(--ink)}
+.collection{margin-top:clamp(34px,3.65vw,52px)}
+.group,.writing,#mine{padding-block:32px 42px;border-top:1px solid var(--line)}
+.group-head,#mine header,.writing header,.search-info{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:22px}
+.group h2,#mine h2,.writing h2,.search-info h2{font-size:clamp(1.65rem,2.55vw,2.1rem);letter-spacing:-.045em;display:flex;align-items:center;gap:12px}
+.group h2 svg,.writing h2 svg{width:1.02em;height:1.02em;stroke-width:1.85;stroke:currentColor;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.shuffle{display:flex;align-items:center;gap:8px;min-height:42px;font-size:.93rem;font-weight:650}
+.shuffle svg{stroke:currentColor;width:19px;stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.shuffle:hover{color:var(--blue)}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:30px 24px}
+#create .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+#create .shot-wrap{aspect-ratio:2.25}
+.card{position:relative;height:100%}
+.shot-wrap{aspect-ratio:1.85;overflow:hidden;position:relative;background:var(--wash);border-radius:11px}
+.shot,.preview{width:100%;height:100%;object-fit:cover}
+.preview{position:absolute;inset:0;opacity:0}
+.preview.on{opacity:1}
+.card-body{margin-top:14px}
+.card h3{font-size:1.25rem;font-weight:720;letter-spacing:-.035em}
+.card h3 a::after{content:"";position:absolute;inset:0;border-radius:10px}
+.card h3 a:focus-visible:after{outline:3px solid var(--blue);outline-offset:4px}
+.card:hover h3,.card:focus-within h3{color:var(--blue)}
+.card p{color:var(--soft);margin-top:6px;font-size:1rem;line-height:1.46}
+.pin{position:absolute;right:9px;top:9px;z-index:1;background:#ffffffea;color:#17171d;border-radius:50%;width:36px;height:36px;display:grid;place-items:center;box-shadow:0 1px 6px #0002}
+.pin svg{fill:none;stroke:currentColor;stroke-linejoin:round;stroke-width:1.8;width:20px}
+.pin[aria-pressed=true] svg{fill:var(--sun)}
+@media(hover:hover) and (pointer:fine){.pin[aria-pressed=false]{opacity:0}.card:hover .pin,.card:focus-within .pin{opacity:1}}
+@media(prefers-reduced-motion:no-preference){.still img,.shot,.pin,.play{transition:transform .24s ease,background .15s ease,opacity .2s ease}.game a:hover .still img,.card:hover .shot{transform:scale(1.025)}}
+.note{font-size:.9rem;color:var(--soft);margin:18px 0 0}
+.text-link{font-weight:650;font-size:.93rem}
+.links,.writing p a,.note a{font-weight:600}
+.links a,.writing p a,.note a{text-decoration:underline;text-decoration-color:var(--line);text-underline-offset:4px}
+.writing .grid{gap:26px 36px}
+.writing h3{font-size:1.2rem;margin:0 0 10px}
+.writing p,.writing ul{color:var(--soft);line-height:1.6}
+.writing li{margin-block:6px}
+footer{border-top:1px solid var(--line);font-size:.92rem;display:flex;gap:20px;flex-wrap:wrap;justify-content:space-between;padding:26px 0 38px;color:var(--soft)}
+footer .links{display:flex;gap:20px;flex-wrap:wrap}
+#mine h2{font-size:1.35rem}
+#mine header{margin-bottom:14px}
+#mine .shelf{display:flex;gap:14px 24px;flex-wrap:wrap}
+.shelf a{display:flex;gap:9px;align-items:center;line-height:1.25;font-size:.92rem;font-weight:620}
+.shelf img{width:40px;height:40px;border-radius:7px;object-fit:cover}
+.shelf a:hover{color:var(--blue)}
+.search-info{margin-bottom:26px}
+button.text-link{text-decoration:underline;text-underline-offset:3px}
+@media(prefers-color-scheme:dark){:root{--body:#17171c;--text:#fff;--wash:#23232c;--soft:#cdccd4;--line:#393942;--blue:#a8c7ff}.play svg{fill:var(--ink)}}
+@media(max-width:1150px){
+.wrap{width:92%}.landscape{height:auto;width:81%;left:34%}.game-row{gap:8px}.game h2{font-size:1.4rem}.play{font-size:.875rem;padding-inline:14px}.top nav{gap:18px}.top .wrap{gap:16px}
+}
+@media(max-width:1020px){
+.top nav{gap:16px;font-size:.875rem}.search{width:174px}.search kbd{display:none}
+.brand{font-size:1.15rem}.game h2 span{display:block;font-size:1.04rem;margin-top:4px}.match{--pic:21vw}.grid{gap:28px 18px}.story{width:60%}.story p{max-width:26em}.versus{width:56px;height:56px;font-size:1.6rem}
+}
+@media(max-width:900px){
+.top nav{display:none}.top .wrap{min-height:64px}.search{width:230px}.search input{font-size:1rem}
+.byline{font-size:.8rem}.byline span:first-child{font-size:.74rem}
+.story p{font-size:1rem;max-width:24em}.grid,.writing .grid{grid-template-columns:repeat(2,minmax(0,1fr))}.writing .grid>div:first-child{grid-column:1/-1}.game p{font-size:1rem}.group,.writing,#mine{padding-block:26px 32px}.game-row{margin-top:14px}.play{padding:10px 12px}.game h2{font-size:1.35rem}
+}
+@media(max-width:720px){
+.wrap{width:91%}.story{width:100%;padding:24px 0 28px}.landscape{width:73%;left:43%;bottom:0}.story p{width:64%;max-width:22em}.story strong{display:block}
+h1{font-size:8vw;margin:13px 0}.game-row{flex-direction:column;align-items:stretch;gap:12px}
+.game h2{font-size:1.4rem}.game h2 span{font-size:1rem}.game p{line-height:1.46}.match{--pic:27vw;--gap:16px}.play{font-size:.94rem;padding:8px 6px;gap:6px}.play svg{width:12px}.versus{width:46px;height:46px;font-size:1.28rem;border-width:3px}
+}
+@media(max-width:560px){
+.top .wrap{gap:8px;min-height:60px}.brand{font-size:1.06rem;gap:7px}.brand img{width:29px;height:29px}.search{width:42%;min-width:0;height:36px;gap:8px;padding:0 8px}.search input::placeholder{font-size:.85rem}
+.byline{gap:8px;font-size:.76rem}.byline span:first-child{font-size:.7rem;letter-spacing:.07em}.byline span+span{padding-left:8px}
+h1{font-size:11.5vw;line-height:1.12;margin:15px 0 12px}.story{padding:21px 0 23px}.story p{width:63%;line-height:1.4;letter-spacing:-.016em}.story strong{display:inline}
+.landscape{width:115%;left:29%}.road{height:15px;background-size:55px 2px;border-width:2px}
+.match{margin-top:21px;--pic:32vw;--gap:14px}.game .still,.shot-wrap{border-radius:8px}.game h2{font-size:1.28rem}.game h2 span{font-size:.94rem}.play{font-size:.86rem;font-weight:690;min-height:44px;letter-spacing:-.02em}.versus{height:38px;width:38px;font-size:1.07rem;border-width:2px;box-shadow:-1px 2px 0 var(--ink)}
+.game p{font-size:1rem;letter-spacing:-.015em}.group-head,.writing header{margin-bottom:18px}.grid,#create .grid,.writing .grid{grid-template-columns:1fr;gap:22px}.card{display:flex;align-items:flex-start;gap:14px}.card .shot-wrap,#create .shot-wrap{flex:0 0 35%;aspect-ratio:1.18}.card-body{margin-top:1px}.card h3{font-size:1.12rem}.card p{line-height:1.37;letter-spacing:-.012em}.pin{width:30px;height:30px;right:4px;top:4px}.pin svg{width:17px}.group h2,.writing h2{font-size:1.52rem;gap:8px}.shuffle{font-size:.84rem;gap:6px}
+}
+@media(max-width:390px){.play svg{display:none}.play{font-size:.83rem}.byline{font-size:.7rem}.byline span:first-child{font-size:.64rem}.search{gap:4px;padding:0 6px}.search svg{width:14px}.top .brand{font-size:.99rem}.search input::placeholder{font-size:.765rem}.group-head{gap:6px}.group-head h2{font-size:1.4rem}.shuffle{font-size:.8rem}}
+@media(min-width:1151px){.landscape{width:79%;height:auto;left:38%}}
+@media(min-width:1600px){.landscape{width:82%;left:37%}}
+.claude img{object-position:center 68%}
+#games img[src="img/rizq.jpg"]{object-position:center 22%}
+@media(min-width:721px) and (max-width:900px) {.story{width:57%}.story p{max-width:95%}}
+@media(min-width:561px) and (max-width:720px) {.landscape{left:42%;width:80%}}
+@media (max-width:560px){.landscape{left:30%;width:115%}.story p{width:62%}}
+@media(max-width:360px){
+    .suffix{display:none}.play svg{display:block}.play{font-size:.9rem}
+    .byline{display:block}.byline span+span{display:block;border:0;padding:0;margin-top:4px}
+    .search{width:37%}
+}
+@media(min-width:435px) and (max-width:560px){
+    .landscape{width:92%;left:36%}
+    .story{padding-bottom:30px}
+    .story p{max-width:17em}
+    h1{font-size:10vw}
+}
+@media(min-width:721px) and (max-width:1150px){.landscape{left:36%;width:81%}}
+@media(min-width:561px) and (max-width:900px){h1{font-size:7.9vw}}
+@media(min-width:901px) and (max-width:1050px){.top nav{gap:14px}.top .wrap{gap:12px}}
+@media(min-width:1800px){.landscape{width:89%;left:35%}}
+</style>
 </head>
 <body>
-
-    <!-- ── Top bar ─────────────────────────────────────────── -->
-    <header class="topbar">
-        <div class="wrap">
-            <a class="brand" href="/" aria-label="Sala Company home">
-                <svg viewBox="0 0 100 100" aria-hidden="true"><defs><linearGradient id="mark" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#6366f1"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><rect width="100" height="100" rx="24" fill="url(#mark)"/><path d="M67 27H43a11.5 11.5 0 0 0 0 23h14a11.5 11.5 0 0 1 0 23H33" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/></svg>
-                Sala Company
-            </a>
-            <div class="search-wrap" role="search">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>
-                <input type="search" id="search" placeholder="Search apps, games and tools…" aria-label="Search apps, games and tools">
-            </div>
-            <button class="bar-btn dark" id="surprise" type="button" aria-label="Surprise me: open a random app">
-                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 3h5v5"/><path d="M4 20L21 3"/><path d="M21 16v5h-5"/><path d="M15 15l6 6"/><path d="M4 4l5 5"/></svg>
-                <span class="label">Surprise me</span>
-            </button>
-            <button class="bar-btn" id="theme-btn" type="button" aria-label="Colour theme: automatic">◐ Auto</button>
-        </div>
-    </header>
-
+<header class="top" id="top">
     <div class="wrap">
-        <!-- ── Hero ────────────────────────────────────────────── -->
-        <section class="hero" aria-labelledby="hero-title">
-            <div class="hero-copy">
-                <div class="pills">
-                    <span class="pill accent" id="app-count">22 free apps</span>
-                    <span class="pill">No sign-up · no install</span>
+        <a class="brand" href="#top"><img src="favicon.svg" width="34" height="34" alt="">Sala Company</a>
+        <nav aria-label="On this page">
+            <a href="#games">Games</a><a href="#ai">AI tools</a><a href="#watch">Watch &amp; listen</a><a href="#create">Create</a><a href="#live">Live data</a><a href="#about">About</a>
+        </nav>
+        <label class="search">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10" cy="10" r="7"/><path d="m15 15 6 6"/></svg>
+            <input type="search" id="search" aria-label="Search all projects" placeholder="Search" autocomplete="off">
+            <kbd>/</kbd>
+        </label>
+    </div>
+</header>
+<main>
+    <section id="chicken-test" aria-labelledby="title">
+        <div class="banner">
+            <div class="wrap">
+                <div class="story">
+                    <div class="byline"><span>Latest experiment</span><span>By Jamal Faisal Almutawa</span></div>
+                    <h1 id="title">The Chicken Test</h1>
+                    <p>I asked Claude and ChatGPT to build a game about a chicken crossing the road. <strong>Which game is more fun to play?</strong></p>
                 </div>
-                <h1 id="hero-title">Little apps, live data and arcade games. <em>Right in your browser.</em></h1>
-                <p class="lede">Find any radio station or live TV channel in a few taps, draw spirographs or chase a yeti up a mountain.<span class="lede-more"> Everything opens in one tap, on desktop or phone.</span></p>
-                <div class="cta">
-                    <a class="primary" id="cta-main" href="#apps">Browse all apps</a>
-                    <a class="secondary" id="cta-alt" href="#live"><span class="pulse" aria-hidden="true"></span>What's live now</a>
-                </div>
+                <svg class="landscape" viewBox="0 0 360 104" aria-hidden="true" shape-rendering="crispEdges" xmlns="http://www.w3.org/2000/svg">
+                    <defs>
+                        <path id="cloud" d="M0 14v-3h4V8h7V5h3V2h4V0h9v2h4v4h3v2h6v2h3v2h5v2z"/>
+                        <path id="bird" d="M0 0h3v1h2v1h2V1h2V0h3v2H9v1H8v1H4V3H3V2H0z"/>
+                        <pattern id="windows" width="6" height="7" patternUnits="userSpaceOnUse"><path d="M1 2h2v3H1z" fill="#ffdc63"/></pattern>
+                        <g id="palm">
+                            <path d="M18 50h5v-9h-1v-8h-1V22h-1V12h-3v14h1v10h1v6h-1zM17 14h3v-3h4V8h5V6h6v2h4V5h-2V3h-8V2h-5v2h-4v3h-2z"/>
+                            <path d="M18 12h5v-2h9v2h5v3h3v6h-2v-2h-4v-2h-4v-2h-6v-1h-5zm-1-1h-5V9H7v1H4v3H1v4H0v5h2v-3h3v-2h4v-2h5v-1h4zm2 3h5v2h4v3h2v7h-2v-3h-3v-3h-2v-2h-4zm-1 0h-5v3H9v4H7v5h3v-3h3v-3h2v-3h3zM7 6H4V3h5V1h5v2h3v3h2v6h-3V9h-4V7H7z"/>
+                        </g>
+                        <g id="towers">
+                            <path d="M28 85h8l-2-23V29h-1V14h-1V0h-1v14h-1v15h-1v33zM11 85h6l-1-26V33h-1V21h-1V9h-1v12h-1v12h-1zm32 0h3V33h-1V23h-1v10h-1z"/>
+                            <path d="M23 49v-4h3v-3h11v3h3v4h2v6h-2v4h-3v3H26v-3h-3v-4h-2v-6zm3-23v-3h2v-2h7v2h2v3h1v4h-1v3h-2v2h-7v-2h-2v-3h-1v-4zM7 53v-3h3v-2h8v2h3v3h1v6h-1v3h-3v2h-8v-2H7v-3H6v-6z"/>
+                            <path d="M21 51h21v2H21zm4-25h13v2H25zM6 55h16v2H6z" fill="#ffdc63"/>
+                        </g>
+                    </defs>
+                    <g fill="#fff6c4">
+                        <use href="#cloud" transform="translate(97 21) scale(.6)"/>
+                        <use href="#cloud" transform="translate(244 14) scale(1.1)"/>
+                        <use href="#cloud" transform="translate(295 48) scale(.65)"/>
+                        <use href="#cloud" transform="translate(156 5) scale(.38)" opacity=".8"/>
+                    </g>
+                    <g fill="#d88d21"><use href="#bird" transform="translate(120 15) scale(.8)"/><use href="#bird" transform="translate(134 11) scale(.5)"/><use href="#bird" transform="translate(233 39) scale(.6)"/></g>
+                    <g fill="#f7b52a">
+                        <path id="blocks" d="M0 104v-4h15v-3h12v-5h9v3h7v-6h7v7h10v-8h5v-5h7v9h7V75h3v-6h2v-6h2v6h3v6h3v15h6V80h12v12h11V79h9v7h8V72h4v-6h7v6h4v20h8v-6h7V72h15v17h7V77h11v19h11V72h8v8h8v10h9V59h6v-4h7v25h4v-9h7v12h14V60h7v22h11V72h7V61h4v-6h7v17h8v14h8V60h14v8h8v17h12v19z"/>
+                        <use href="#blocks" fill="url(#windows)"/>
+                        <use href="#towers" transform="translate(252 16) scale(1.04)"/>
+                    </g>
+                    <g fill="#e99822">
+                        <path d="M20 104v-2h15v-3h8v-2h12v-2h16v-4h7v6h8v-7h11v-4h9v8h13v-7h19v4h13v-7h31v9h28v-7h10v-5h13v5h9v-3h5v6h15v-4h11v5h13v-7h6v-3h16v4h15v-5h11v6h17v19z"/>
+                        <use href="#palm" transform="translate(91 64) scale(.8)"/>
+                        <use href="#palm" transform="translate(344 41) scale(-1.25 1.25)"/>
+                        <use href="#palm" transform="translate(225 78) scale(.55)"/>
+                    </g>
+                    <g fill="#cb7820"><path d="M28 104v-1h34v-2h12v-2h14v1h9v-3h6v1h18v-3h17v-2h58v2h23v-3h14v2h12v-2h31v3h16v-4h31v-3h27v15z"/></g>
+                    <g fill="#fff9d7"><path d="M215 11h2v3h3v2h-3v3h-2v-3h-3v-2h3zm23 39h2v2h2v2h-2v2h-2v-2h-2v-2h2z"/></g>
+                    <g transform="translate(126,4)">
+                        <path fill="#b86314" d="M20 97v-2h9v-1h41v1h10v2h-9v1H28v-1z"/>
+                        <g fill="#fff9dc">
+                            <path d="M2 86v-3h3v-2h7v2h3v2h4v4h-6v-1H5v-2zm-13 3h5v3h-5zm-7-12h8v2h-8zm3-15H2v2h-17zm-14-11h24v2h-24zm16-8h10v2h-10z"/>
+                        </g>
+                        <g fill="#191920">
+                            <!-- Left foot pushing off and right foot reaching forward -->
+                            <path d="M34 68h9v10h-4v3h-6v3H22v-3h-4v-5h-3v-8h3v-3h5v3h4v5h7zM54 71h10v6h4v3h3v-3h4v-3h9v3h2v6h-4v3h-5v4H64v-3h-4v-4h-3v-3h-3z"/>
+                            <path fill="#ff8c18" d="M36 72h4v4h-4v3h-6v2h-6v-3h-3v-5h-3v-4h4v3h2v4h12zm21 2h5v5h3v3h4v2h4v-4h4v-3h6v4h-4v3h-5v3h-8v-3h-4v-3h-2v-3h-3z"/>
+                            <path fill="#ffd446" d="M73 81h4v-3h5v2h-4v2h-5zM19 69h3v4h-3z"/>
+                            <!-- Comb -->
+                            <path d="M37 25v-8h-5V7h3V4h8v2h4V3h3V0h9v3h3v5h3V6h9v3h3v10h-3v6z"/>
+                            <path fill="#ff4930" d="M41 21v-6h-5V8h6v3h8V6h3V4h5v3h1v7h9v-4h5v7h-4v4z"/>
+                            <path fill="#ce2322" d="M41 21v-6h4v2h18v-3h6v6z"/>
+                            <!-- Tail and body -->
+                            <path d="M42 16h25v2h6v4h4v6h3v22h-5v11h-4v7h-6v6h-7v3H34v-3h-8v-5h-6v-6h-6v-8H9v-8H4v-8H1V28h11v3h5v4h4v4h11v-9h3v-7h3v-4h4z"/>
+                            <path fill="#fffef8" d="M45 20h20v2h6v4h3v6h2v15h-5v13h-4v6h-5v5h-6v2H36v-3h-8v-5h-5v-6h-5v-7h-5v-7H8v-8H5v-5h5v3h5v4h4v4h17V31h3v-6h3v-3h3z"/>
+                            <path fill="#c9c5d3" d="M8 38h4v5h5v6h6v7h5v5h5v4h7v3h15v-2h7v-3h5v3h-5v5h-6v2H36v-3h-8v-5h-5v-6h-5v-7h-5v-7H8z"/>
+                            <path fill="#ebe9f1" d="M33 58h6v4h17v-2h7v-4h5v6h-4v3h-9v3H40v-3h-7zM36 32h3v10h-3z"/>
+                            <!-- Wing -->
+                            <path d="M39 42H24v-3H13v5h-3v7h3v6h5v4h6v3h12v-3h7v-4h4v-9h-4v-3h-4z"/>
+                            <path fill="#fffef8" d="M37 46H23v-3h-7v4h-2v3h3v5h4v3h5v2h9v-3h6v-3h2v-5h-6z"/>
+                            <path fill="#d3cfdd" d="M16 49h6v3h6v3h11v2h-4v3h-9v-2h-5v-3h-4z"/>
+                            <!-- Face, beak and wattle -->
+                            <path d="M57 30h7v2h2v8h-2v2h-7v-2h-2v-8h2z"/><path fill="white" d="M57 32h3v3h-3z"/>
+                            <path fill="#ffad86" d="M47 43h8v4h-8z"/>
+                            <path d="M64 45h14v12h-3v4H64v-4h-3v-9h3z"/>
+                            <path fill="#e22d22" d="M67 48h8v7h-3v3h-6v-3h-2v-4h3z"/>
+                            <path fill="#ff6040" d="M66 50h4v4h-4z"/>
+                            <path d="M71 34h11v2h6v3h5v3h4v5h-7v3H71z"/>
+                            <path fill="#f89322" d="M75 38h6v2h6v3h6v1h-6v2H75z"/>
+                            <path fill="#ffcf39" d="M75 38h6v2h6v3H75z"/>
+                            <path d="M89 28h9v3h-9zm-4-6h4v-4h4v-3h4v5h-4v3h-4v3h-4zm-4-12h4v7h-4z"/>
+                        </g>
+                    </g>
+                </svg>
             </div>
-
-            <!-- Featured: pick 3–5 projects. Each slide is a plain link, so the first one shows without JavaScript -->
-            <div class="carousel" aria-roledescription="carousel" aria-label="Featured apps">
-                <div class="slides" id="slides">
-                    <a class="slide on" href="https://radio.sala.company" style="--k: var(--c-watch)" aria-roledescription="slide" aria-label="1 of 5: Sala Radio">
-                        <img src="img/radio.jpg" width="640" height="400" alt="Sala Radio: the station picker up close, with France chosen under Genres and its stations listed with their logos" fetchpriority="high">
-                        <span class="slide-text">
-                            <span class="kicker">Updated · New station finder</span>
-                            <span class="slide-name">Sala Radio</span>
-                            <span class="slide-pitch">Find your favorite station among thousands in a few taps: collection, country, genre, station.</span>
-                        </span>
-                    </a>
-                    <a class="slide" href="https://video.sala.company" style="--k: var(--c-watch)" aria-roledescription="slide" aria-label="2 of 5: Sala Video">
-                        <img src="img/video.jpg" width="640" height="400" alt="Sala Video: the channel picker up close, with Kuwait chosen under Countries and its Arabic channels listed with flags" loading="lazy">
-                        <span class="slide-text">
-                            <span class="kicker">Updated · AirPlay to Apple TV</span>
-                            <span class="slide-name">Sala Video</span>
-                            <span class="slide-pitch">Find any of 12,000 live channels by language, country and genre, then send it to your Apple TV.</span>
-                        </span>
-                    </a>
-                    <a class="slide" href="https://flattery.sala.company" style="--k: var(--c-live)" aria-roledescription="slide" aria-label="3 of 5: Flattery">
-                        <img src="img/flattery.jpg" width="640" height="400" alt="Flattery: an app store of software clones, each with a crowd rating" loading="lazy">
-                        <span class="slide-text">
-                            <span class="kicker">New · Updated every 8 hours</span>
-                            <span class="slide-name">Flattery</span>
-                            <span class="slide-pitch">Free clones of the apps you pay for, found on X and rated by the crowd and GitHub.</span>
-                        </span>
-                    </a>
-                    <a class="slide" href="https://how.sala.company" style="--k: var(--c-ai)" aria-roledescription="slide" aria-label="4 of 5: How">
-                        <img src="img/how.jpg" width="640" height="400" alt="How: a pair of scissors drawn on cream paper with its parts numbered 1, 2 and 3" loading="lazy">
-                        <span class="slide-text">
-                            <span class="kicker">New · AI</span>
-                            <span class="slide-name">How</span>
-                            <span class="slide-pitch">Type any thing and get an exploded view with every part numbered, in 17 languages.</span>
-                        </span>
-                    </a>
-                    <a class="slide" href="https://yeti.sala.company" style="--k: var(--c-games)" aria-roledescription="slide" aria-label="5 of 5: Yeti">
-                        <img src="img/yeti.jpg" width="640" height="400" alt="Yeti: a penguin jumps a snowball on icy ledges while a yeti throws snowballs from the top" loading="lazy">
-                        <span class="slide-text">
-                            <span class="kicker">New game</span>
-                            <span class="slide-name">Yeti</span>
-                            <span class="slide-pitch">Help a penguin up the icy ledges, jump the snowballs and pull the bolts holding up the peak.</span>
-                        </span>
-                    </a>
-                </div>
-                <div class="carousel-nav" id="carousel-nav" hidden>
-                    <div class="dots" id="dots"></div>
-                    <div class="arrows">
-                        <button class="arrow" id="prev" type="button" aria-label="Previous featured app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M15 18l-6-6 6-6"/></svg></button>
-                        <button class="arrow" id="next" type="button" aria-label="Next featured app"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18l6-6-6-6"/></svg></button>
+            <div class="road"></div>
+        </div>
+        <div class="wrap match">
+            <article class="game claude" data-search="chicken test chicken cross claude opus 5.5 blender game road crossing">
+                <a href="https://chicken.sala.company/" aria-label="Play Claude’s game">
+                    <div class="still"><img src="img/claude.jpg" width="800" height="475" fetchpriority="high" alt="A chicken waits by a busy road with cars and a railway crossing."></div>
+                    <div class="game-row">
+                        <h2>Claude <span>Opus 5.5</span></h2>
+                        <span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 1v14l12-7z"/></svg><span>Play Claude<span class="suffix">’s game</span></span></span>
                     </div>
-                </div>
-            </div>
+                </a>
+                <p>Claude built the first game. It even chose Blender, a 3D design tool, to make the game look more realistic.</p>
+            </article>
+            <article class="game astra" data-search="chicken test chicken cross chatgpt gpt-6.3 astra medium openai game road crossing">
+                <a href="https://chickengpt.sala.company/" aria-label="Play Astra’s game">
+                    <div class="still"><img src="img/astra.jpg" width="1280" height="800" fetchpriority="high" alt="The chicken faces a truck and a police car on a coastal road at sunset."></div>
+                    <div class="game-row">
+                        <h2>ChatGPT <span>GPT-6.3 Astra</span></h2>
+                        <span class="play"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 1v14l12-7z"/></svg><span>Play Astra<span class="suffix">’s game</span></span></span>
+                    </div>
+                </a>
+                <p>I gave Claude’s code to Astra and said, “Do the same, or better.” It combined Classic, Adventure and Chaos in one game.</p>
+            </article>
+            <span class="versus" aria-hidden="true">VS</span>
+        </div>
+    </section>
+
+    <div class="wrap collection" id="apps">
+        <div class="search-info" id="matches" hidden><h2 role="status" id="count"></h2><button type="button" id="clear" class="text-link">Clear search</button></div>
+        <section id="mine" hidden>
+            <header><h2>Your apps</h2><button class="text-link" id="forget" type="button">Clear history and pins</button></header>
+            <ul class="shelf"></ul>
         </section>
+<section class="group" id="games" aria-labelledby="games-title" data-cat="games">
+<div class="group-head"><h2 id="games-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 6h8c3 0 4 3 5 7s1 6-1 6c-2 1-4-3-6-3h-4c-2 0-4 4-6 3-2 0-2-2-1-6s2-7 5-7z"/><path d="M6 11h4m-2-2v4M15 12h.15m2-2h.15"/></svg>More games</h2><button id="surprise" class="shuffle" title="Open a random game" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 5h3c4 0 8 14 12 14h3m-3-3 3 3-3 3M3 19h3c1.6 0 3-2 4-4m4-7c1-2 2-3 4-3h3m-3-3 3 3-3 3"/></svg>Surprise me</button></div>
+<ul class="grid">
+<li class="item" data-added="2026-10-17" data-tags="yeti penguin climbing platformer arcade retro snowball seal ice ladders barrels classic game vibe coded">
+<article class="card">
+<div class="shot-wrap" data-preview="vid/yeti.mp4"><img class="shot" src="img/yeti.jpg" width="640" height="400" alt="Yeti: a penguin jumps a snowball on icy ledges while a yeti throws snowballs from the top" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://yeti.sala.company">Yeti</a></h3>
+<p>Climb the mountain and rescue a chick while a yeti throws snowballs at you.</p></div></article>
+</li>
+<li class="item" data-added="2026-10-17" data-tags="sand digger dig dug digging desert dunes arcade retro bedouin lizard cobra slingshot pots tunnels classic game vibe coded">
+<article class="card">
+<div class="shot-wrap" data-preview="vid/sand.mp4"><img class="shot" src="img/sand.jpg" width="640" height="400" alt="Sand Digger: a boy in a keffiyeh slings a pebble at a stunned lizard in a sand tunnel while a cobra rears up in the shaft" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://sand.sala.company">Sand Digger</a></h3>
+<p>Dig through the dunes. Watch out for lizards and a cobra that spits venom.</p></div></article>
+</li>
+<li class="item" data-added="2026-10-17" data-tags="heli attack helicopter shooter scramble cobra arcade retro side-scrolling cave boss power-ups chiptune game vibe coded">
+<article class="card">
+<div class="shot-wrap" data-preview="vid/heli.mp4"><img class="shot" src="img/heli.jpg" width="640" height="400" alt="Heli Attack: a helicopter fires over green hills as missiles launch from a plateau" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://heliattack.sala.company">Heli Attack</a></h3>
+<p>Fly through six caves and face the final helicopter boss.</p></div></article>
+</li>
+<li class="item" data-added="2026-10-05" data-tags="rizq roguelike rogue brogue kuwait dungeon desert camel ascii daily trader diwaniya herd">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/rizq.jpg" width="720" height="720" alt="Rizq: the title screen of the Kuwaiti roguelike, with its goals and the New run and Daily run buttons" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://rizq.sala.company">Rizq</a></h3>
+<p>Can you build a camel herd and return home to Kuwait with 100,000 KD?</p></div></article>
+</li>
+<li class="item" data-added="2026-02-19" data-tags="rubik cube 3d puzzle game three.js react">
+<article class="card">
+<div class="shot-wrap" data-preview="vid/cube.mp4"><img class="shot" src="img/cube.jpg" width="640" height="400" alt="A 3D Rubik's Cube in the browser" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://cube.sala.company">3D Rubik’s Cube</a></h3>
+<p>Mix up the colours and solve the cube. Ask for a hint if you get stuck.</p></div></article>
+</li>
+<li class="item" data-added="2025-09-22" data-tags="breakout brick breaker arcade retro game vibe coded power-ups bosses levels">
+<article class="card">
+<div class="shot-wrap" data-preview="vid/breakout.mp4"><img class="shot" src="img/breakout.jpg" width="640" height="400" alt="Breakout 2.0: neon bricks, gold bricks and several balls in play above a paddle firing rockets" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://breakout.sala.company">Breakout</a></h3>
+<p>Break bricks and beat the bosses across 76 levels.</p></div></article>
+</li>
+<li class="item" data-added="2026-10-17" data-tags="last marine standing fps first person shooter doom freedoom chocolate doom retro 90s classic demons marine guns levels episodes webassembly">
+<article class="card">
+<div class="shot-wrap" data-preview="vid/last.mp4"><img class="shot" src="img/last.jpg" width="640" height="400" alt="Last Marine Standing: a pistol aimed down a stone corridor above the classic health, ammo and armor status bar" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://last.sala.company">Last Marine Standing</a></h3>
+<p>Play 36 levels of a 1990s shooter on your computer. Your browser saves your progress.</p></div></article>
+</li>
+<li class="item" data-added="2025-09-22" data-tags="galactic defender space shooter galaga arcade game vibe coded">
+<article class="card">
+<div class="shot-wrap" data-preview="vid/galactic.mp4"><img class="shot" src="img/galactic.jpg" width="640" height="400" alt="Galactic Defender: a green ship fires up the screen at red enemy fighters, score 100 in wave 1" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://galacticdefender.sala.company">Galactic Defender</a></h3>
+<p>How many waves of enemy ships can you survive?</p></div></article>
+</li>
+<li class="item" data-cat="games" data-added="2025-09-22" data-tags="tetris puzzle blocks game vibe coded">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/tetris.jpg" width="640" height="400" alt="Tetris: a stack of colored blocks with a yellow square falling, beside the score and controls" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://tetris.sala.company">Tetris</a></h3>
+<p>Rotate the falling blocks and fill each row before the stack reaches the top.</p></div></article>
+</li>
+</ul>
+</section>
+<section class="group" id="ai" aria-labelledby="ai-title" data-cat="ai">
+<div class="group-head"><h2 id="ai-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 3q1 8 8 9-7 1-8 9-1-8-8-9 7-1 8-9zM18 2v6m-3-3h6m-1 11v4m-2-2h4"/></svg>AI tools and guides</h2></div>
+<ul class="grid">
+<li class="item" data-added="2026-10-27" data-tags="how does it work how things work explainer exploded view diagram parts engine scissors can opener zipper refrigerator house tell me why picture book kids children education learn ai claude openai image arabic language languages 3d sketchfab wikipedia">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/how.jpg" width="640" height="400" alt="How: a pair of scissors drawn on cream paper with its parts numbered 1, 2 and 3" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://how.sala.company">How does it work?</a></h3>
+<p>See the parts of an object in a numbered drawing. Explore the free gallery in 17 languages.</p></div></article>
+</li>
+<li class="item" data-added="2026-10-13" data-tags="scene to story video story writer writing poem poetry screenplay prose haiku fairy tale noir ai claude camera youtube transcribe describe quill parchment scroll arabic language languages">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/story.jpg" width="640" height="400" alt="Scene to Story: a parchment page with a gold quill logo and the words One minute of life, written as a story" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://story.sala.company">Scene to Story</a></h3>
+<p>Turn one minute of video into a story, poem or screenplay in English, Arabic or another language.</p></div></article>
+</li>
+<li class="item" data-added="2025-09-22" data-tags="webai web ai private local chat llm llama phi mistral qwen gemma tinyllama webgpu webllm offline">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/webai.jpg" width="640" height="400" alt="WebAI: a chat window with a model picker" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://webai.sala.company">WebAI</a></h3>
+<p>Chat with an AI model that runs on your own device. Your messages stay there. Requires WebGPU.</p></div></article>
+</li>
+<li class="item" data-added="2026-07-31" data-tags="harmony suno ai music song prompt builder lyrics">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/harmony.jpg" width="640" height="400" alt="Harmony: the song idea form and generated prompt output" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://harmony.sala.company">Harmony</a></h3>
+<p>Describe the song you have in mind and get a prompt you can use in Suno.</p></div></article>
+</li>
+<li class="item" data-cat="ai" data-added="2025-09-28" data-tags="learn ai how artificial intelligence neural networks language models explainer education">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/understand.jpg" width="640" height="400" alt="How AI Works: the opening page, AI Explained" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://understand.sala.company">How AI works</a></h3>
+<p>Learn how computers recognise patterns and generate text, in plain English.</p></div></article>
+</li>
+<li class="item" data-cat="ai" data-added="2025-09-22" data-tags="ai tools collection directory resources websites experiments free">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/ai.jpg" width="640" height="400" alt="AI Tools Collection: a table of AI websites and what they're best for" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://ai.sala.company">AI tools collection</a></h3>
+<p>Find an AI tool for your next project and see which ones you can use for free.</p></div></article>
+</li>
+</ul>
+<p class="note">To create a new drawing or story, you need your own OpenRouter key and paid AI credits.</p>
+</section>
+<section class="group" id="watch" aria-labelledby="watch-title" data-cat="watch">
+<div class="group-head"><h2 id="watch-title"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="14" rx="2"/><path d="m10 8 5 3-5 3zM8 21h8"/></svg>Watch and listen</h2></div>
+<ul class="grid">
+<li class="item" data-added="2026-10-16" data-updated="2026-11-10" data-update-note="New station finder" data-tags="sala radio internet radio online radio stations stream streaming player station finder station picker browse by country genre fm am music news talk jazz classical rock pop electronic somafm radio browser iprd m3u pls icecast shoutcast songs now playing presets favorites share sleep timer free">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/radio.jpg" width="640" height="400" alt="Sala Radio: the station picker up close, with columns for countries, genres and stations, France chosen and its stations listed with their logos" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://radio.sala.company">Sala Radio</a></h3>
+<p>Listen to a station from home or discover music from another country.</p></div></article>
+</li>
+<li class="item" data-added="2026-10-16" data-updated="2026-11-10" data-update-note="Channel finder and AirPlay to Apple TV" data-tags="sala video m3u tv video live tv television channels iptv iptv-org free-tv playlist m3u8 hls stream streaming player channel finder channel picker browse by language country genre airplay apple tv cast send share link vlc retro news sports movies music kids presets favorites free">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/video.jpg" width="640" height="400" alt="Sala Video: the channel picker up close, with columns for countries, genres and channels, Kuwait chosen and its Arabic channels listed with flags" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://video.sala.company">Sala Video</a></h3>
+<p>Choose from 12,000 live TV channels. Watch in your browser or on Apple TV.</p></div></article>
+</li>
+<li class="item" data-added="2026-02-19" data-tags="ipod music player classic mp3 audio browser">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/music.jpg" width="640" height="400" alt="iPod Classic Player: a white iPod with a click wheel" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://music.sala.company">iPod Classic Player</a></h3>
+<p>Remember the click wheel? Use it to play your own MP3s.</p></div></article>
+</li>
+</ul>
+</section>
+<section class="group" id="create" aria-labelledby="create-title" data-cat="create">
+<div class="group-head"><h2 id="create-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m4 15-1 6 6-1L21 8q2-2-1-5t-5 0zM13 6l5 5M5 15l4 4"/></svg>Create</h2></div>
+<ul class="grid">
+<li class="item" data-added="2026-10-14" data-tags="artograph spirograph drawing draw art gears wheel ring pen pattern rosette spiral toy creative svg png recipes layers">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/artograph.jpg" width="640" height="400" alt="Artograph: a spirograph pattern of teal, violet and coral loops beside one-tap recipes and numbered steps for picking a ring and a wheel" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://art.sala.company">Artograph</a></h3>
+<p>Turn a small wheel inside a ring to draw colourful patterns. Save or share your design.</p></div></article>
+</li>
+<li class="item" data-added="2025-09-25" data-tags="secret emoji hidden message steganography unicode encode">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/secret.jpg" width="640" height="400" alt="Secret Emoji Messenger: encode and decode panels with an emoji picker" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://secret.sala.company">Secret Emoji Messenger</a></h3>
+<p>Hide a message inside one emoji. Send it to a friend and see if they can find it.</p></div></article>
+</li>
+</ul>
+</section>
+<section class="group" id="live" aria-labelledby="live-title" data-cat="live">
+<div class="group-head"><h2 id="live-title"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M1 12h5l4-10 4 20 4-10h5"/></svg>Live data</h2></div>
+<ul class="grid">
+<li class="item" data-added="2026-05-13" data-tags="news live world news headlines breaking alerts aggregator osint disaster earthquake video youtube bluesky telegram trending the world now">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/news.jpg" width="640" height="400" alt="Sala News: a feed of live world headlines, newest first" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://news.sala.company">Sala News</a></h3>
+<p>Read the latest headlines from around 95 sources. See when several report the same story.</p></div></article>
+</li>
+<li class="item" data-added="2026-09-27" data-tags="heat currencies bonds market rates government treasury yields" >
+<article class="card"><div class="shot-wrap"><img class="shot" src="img/rates.jpg" width="640" height="400" alt="Government bond yield curves across countries" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://heat.sala.company/rates/">Market overview</a></h3>
+<p>Compare interest rates and government bond yields across countries.</p></div></article>
+</li>
+<li class="item" data-added="2026-10-31" data-tags="flattery clones clone software apps app store alternatives free alternative open source reverse engineered reimagined white room tribute vibe coded photoshop word excel figma github stars x twitter hacker news ratings loved crowd">
+<article class="card">
+<div class="shot-wrap"><img class="shot" src="img/flattery.jpg" width="640" height="400" alt="Flattery: an app store of software clones, each row with an icon, what it clones and a crowd rating such as Loved 77" loading="lazy"></div>
+<div class="card-body"><h3><a href="https://flattery.sala.company">Flattery</a></h3>
+<p>Find free alternatives to popular software and see how people rate them.</p></div></article>
+</li>
+</ul>
+<p class="note">More market data from Heat <span class="links">&nbsp; <a href="https://heat.sala.company/forex/">Currencies</a> &nbsp; <a href="https://heat.sala.company/metals/">Metals</a> &nbsp; <a href="https://heat.sala.company/energy/">Energy</a> &nbsp; <a href="https://heat.sala.company/etfs/">Funds</a></span></p>
+</section>
 
-        <!-- ── Live strip: static links that work without JavaScript; the script fills in the top headline from
-             news.sala.company/breaking.json and prices from heat.sala.company/pulse.json, and refreshes both ── -->
-        <section class="live-strip" id="pulse" aria-label="Live right now">
-            <a class="ls-news" id="ls-news" href="https://news.sala.company">
-                <span class="ls-tag"><span class="pulse" aria-hidden="true"></span>Live</span>
-                <span class="ls-text">
-                    <span class="ls-head" id="ls-head">World headlines from about 95 sources, refreshed every few minutes</span>
-                    <span class="ls-meta" id="ls-meta">Sala News</span>
-                </span>
-            </a>
-            <ul class="ls-prices" id="ls-prices">
-                <li><a href="https://heat.sala.company/"><span class="ls-sym">Crypto</span><span class="ls-px">Heat</span></a></li>
-                <li><a href="https://heat.sala.company/metals/"><span class="ls-sym">Gold</span><span class="ls-px">Heat</span></a></li>
-                <li><a href="https://heat.sala.company/energy/"><span class="ls-sym">Oil</span><span class="ls-px">Heat</span></a></li>
-            </ul>
-        </section>
-
-        <!-- ── Your apps: the apps this visitor pinned or opened, kept only in this browser (localStorage "sala-go") ── -->
-        <section class="fresh" id="mine" aria-labelledby="mine-title" hidden>
-            <div class="row-head">
-                <h2 class="section-title" id="mine-title">Your apps</h2>
-                <p class="row-meta"><span id="mine-progress"></span><button class="link-btn" type="button" id="mine-forget">Forget</button></p>
+    <section id="about" class="writing">
+        <header><h2>About Sala Company</h2></header>
+        <div class="grid">
+            <div><h3>Jamal Faisal Almutawa</h3>
+                <p>I spent 21 years in telecom. Now I use AI to build browser games and tools here in Kuwait. I also write about technology and business.</p>
             </div>
-            <ul class="shelf" id="mine-shelf"></ul>
-            <p class="next-up" id="next-up" hidden></p>
-        </section>
-
-        <!-- ── Just added (first visit) or New since your last visit (returning): from data-added and data-updated ── -->
-        <section class="fresh" id="fresh" aria-labelledby="fresh-title" hidden>
-            <div class="row-head">
-                <h2 class="section-title" id="fresh-title">Just added</h2>
-                <p class="row-meta"><a class="link-btn follow-open" href="https://ntfy.sh/sala-company-new-apps" target="_blank" rel="noopener">🔔 Get updates</a></p>
+            <div><h3><a href="https://mutawa.substack.com/">Early Wake Up Club</a></h3>
+                <p>Two articles from my newsletter</p>
+                <ul class="links"><li><a href="https://mutawa.substack.com/p/the-great-ai-chip-war-how-china-and">The Great AI Chip War</a></li><li><a href="https://mutawa.substack.com/p/the-trillion-dollar-club">The Trillion Dollar Club</a></li></ul>
             </div>
-            <p class="row-sub" id="fresh-sub" hidden></p>
-            <ul class="shelf" id="shelf"></ul>
-        </section>
-
-        <main id="apps">
-            <div class="filters-row">
-                <h2 class="sr-only">All apps</h2>
-                <div class="filters" role="group" aria-label="Show category">
-                    <button class="filter" type="button" data-filter="all"    aria-pressed="true">All</button>
-                    <button class="filter" type="button" data-filter="live"   aria-pressed="false">Live data</button>
-                    <button class="filter" type="button" data-filter="games"  aria-pressed="false">Games</button>
-                    <button class="filter" type="button" data-filter="ai"     aria-pressed="false">AI</button>
-                    <button class="filter" type="button" data-filter="watch"  aria-pressed="false">Watch &amp; listen</button>
-                    <button class="filter" type="button" data-filter="create" aria-pressed="false">Create</button>
-                </div>
-            </div>
-
-            <!--
-              Every card: data-added (YYYY-MM-DD) drives the New badge (30 days) and Just added (45 days).
-              Keep the text to one line; data-tags carry the search words.
-            -->
-
-            <!-- ── Live data ─────────────────────────────────────── -->
-            <section class="group" id="live" data-cat="live" aria-labelledby="live-title">
-                <div class="group-head">
-                    <h2 id="live-title">Live right now</h2>
-                    <p>Refreshed every few minutes, all day.</p>
-                </div>
-                <ul class="grid wide">
-                    <li class="item" data-added="2026-05-13" data-tags="news live world news headlines breaking alerts aggregator osint disaster earthquake video youtube bluesky telegram trending the world now">
-                        <article class="card news">
-                            <div class="shot-wrap"><img class="shot" src="img/news.jpg" width="640" height="400" alt="Sala News: a feed of live world headlines, newest first" fetchpriority="high"></div>
-                            <div class="card-body">
-                                <div class="card-title-row">
-                                    <h3><a href="https://news.sala.company">Sala News — The World Now</a></h3>
-                                    <span class="badge badge-live">Breaking alerts</span>
-                                </div>
-                                <div class="breaking" id="breaking"><span class="pulse" aria-hidden="true"></span><span>Stories are flagged Breaking when several sources report them at once.</span></div>
-                                <p>World headlines from about 95 news, OSINT and disaster sources, newest first.</p>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2026-09-27" data-tags="heat crypto heatmap bitcoin coins market prices rsi trend moving average signals scorecard stop loss forex currency currencies exchange rates dollar euro metals precious gold silver platinum palladium energy oil crude wti brent diesel gasoline natural gas etf etfs funds stocks sectors themes spy qqq sp500 nasdaq semiconductors countries rates bonds bond yields yield curve treasury gilts bunds inverted recession interest">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/heat.jpg" width="640" height="400" alt="Heat: a crypto heatmap of coin tiles coloured blue for gains and red for losses" fetchpriority="high"></div>
-                            <div class="card-body">
-                                <div class="card-title-row">
-                                    <h3><a href="https://heat.sala.company">Heat — Market Heatmaps</a></h3>
-                                    <span class="badge badge-beta">Beta</span>
-                                </div>
-                                <nav class="sublinks" aria-label="Heat markets">
-                                    <a href="https://heat.sala.company">Crypto</a>
-                                    <a href="https://heat.sala.company/forex/">Forex</a>
-                                    <a href="https://heat.sala.company/metals/">Metals</a>
-                                    <a href="https://heat.sala.company/energy/">Energy</a>
-                                    <a href="https://heat.sala.company/etfs/">ETFs</a>
-                                    <a href="https://heat.sala.company/rates/">Rates</a>
-                                </nav>
-                                <p>Market heatmaps refreshed every 10 minutes, with a daily signal scorecard. Not financial advice.</p>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2026-10-31" data-tags="flattery clones clone software apps app store alternatives free alternative open source reverse engineered reimagined white room tribute vibe coded photoshop word excel figma github stars x twitter hacker news ratings loved crowd">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/flattery.jpg" width="640" height="400" alt="Flattery: an app store of software clones, each row with an icon, what it clones and a crowd rating such as Loved 77" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row">
-                                    <h3><a href="https://flattery.sala.company">Flattery — Clones, Rated</a></h3>
-                                    <span class="badge badge-beta">Beta</span>
-                                </div>
-                                <nav class="sublinks" aria-label="Flattery pages">
-                                    <a href="https://flattery.sala.company">Discover</a>
-                                    <a href="https://flattery.sala.company/alternatives/">Free alternatives</a>
-                                    <a href="https://flattery.sala.company/stats/">Stats</a>
-                                </nav>
-                                <p>Free clones of apps you know, found on X and rated by the crowd and GitHub. Updated every 8 hours.</p>
-                            </div>
-                        </article>
-                    </li>
-                </ul>
-            </section>
-
-            <!-- ── Games ─────────────────────────────────────────── -->
-            <section class="group" id="games" data-cat="games" aria-labelledby="games-title">
-                <div class="group-head">
-                    <h2 id="games-title">Games</h2>
-                    <p>Free on desktop and phone. Most were vibe coded from the start.</p>
-                </div>
-                <ul class="grid">
-                    <li class="item" data-added="2026-10-17" data-tags="last marine standing fps first person shooter doom freedoom chocolate doom retro 90s classic demons marine guns levels episodes webassembly">
-                        <article class="card">
-                            <div class="shot-wrap" data-preview="vid/last.mp4"><img class="shot" src="img/last.jpg" width="640" height="400" alt="Last Marine Standing: a pistol aimed down a stone corridor above the classic health, ammo and armor status bar" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://last.sala.company">Last Marine Standing</a></h3></div>
-                                <p>A classic 90s shooter: 36 levels with full sound and music.</p>
-                                <ul class="tags"><li>Saves in browser</li><li>Desktop</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2026-10-05" data-tags="rizq roguelike rogue brogue kuwait dungeon desert camel ascii daily trader diwaniya herd">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/rizq.jpg" width="720" height="720" alt="Rizq: the title screen of the Kuwaiti roguelike, with its goals and the New run and Daily run buttons" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://rizq.sala.company">Rizq — A Kuwaiti Roguelike</a></h3></div>
-                                <p>Build a camel herd, trade at diwaniyas and make it home with 100,000 KD.</p>
-                                <ul class="tags"><li>Daily run</li><li>Phone</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2026-10-17" data-tags="heli attack helicopter shooter scramble cobra arcade retro side-scrolling cave boss power-ups chiptune game vibe coded">
-                        <article class="card">
-                            <div class="shot-wrap" data-preview="vid/heli.mp4"><img class="shot" src="img/heli.jpg" width="640" height="400" alt="Heli Attack: a helicopter fires over green hills as missiles launch from a plateau" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://heliattack.sala.company">Heli Attack</a></h3></div>
-                                <p>A retro cave shooter with six stages, a gunship boss and chiptunes.</p>
-                                <ul class="tags"><li>Phone</li><li>Gamepad</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2026-10-17" data-tags="sand digger dig dug digging desert dunes arcade retro bedouin lizard cobra slingshot pots tunnels classic game vibe coded">
-                        <article class="card">
-                            <div class="shot-wrap" data-preview="vid/sand.mp4"><img class="shot" src="img/sand.jpg" width="640" height="400" alt="Sand Digger: a boy in a keffiyeh slings a pebble at a stunned lizard in a sand tunnel while a cobra rears up in the shaft" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://sand.sala.company">Sand Digger</a></h3></div>
-                                <p>Tunnel the dunes, sling the lizards and dodge the cobra's venom.</p>
-                                <ul class="tags"><li>Phone</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2026-10-17" data-tags="yeti penguin climbing platformer arcade retro snowball seal ice ladders barrels classic game vibe coded">
-                        <article class="card">
-                            <div class="shot-wrap" data-preview="vid/yeti.mp4"><img class="shot" src="img/yeti.jpg" width="640" height="400" alt="Yeti: a penguin jumps a snowball on icy ledges while a yeti throws snowballs from the top" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://yeti.sala.company">Yeti</a></h3></div>
-                                <p>Climb the ice and rescue a chick from a snowball-throwing yeti.</p>
-                                <ul class="tags"><li>Phone</li><li>Gamepad</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2026-02-19" data-tags="rubik cube 3d puzzle game three.js react">
-                        <article class="card">
-                            <div class="shot-wrap" data-preview="vid/cube.mp4"><img class="shot" src="img/cube.jpg" width="640" height="400" alt="A 3D Rubik's Cube in the browser" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://cube.sala.company">3D Rubik's Cube</a></h3></div>
-                                <p>Scramble, turn and solve a cube in 3D, with hints when you're stuck.</p>
-                                <ul class="tags"><li>Puzzle</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2025-09-22" data-tags="breakout brick breaker arcade retro game vibe coded power-ups bosses levels">
-                        <article class="card">
-                            <div class="shot-wrap" data-preview="vid/breakout.mp4"><img class="shot" src="img/breakout.jpg" width="640" height="400" alt="Breakout 2.0: neon bricks, gold bricks and several balls in play above a paddle firing rockets" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://breakout.sala.company">Vibe Coded Breakout</a></h3></div>
-                                <p>76 levels in 4 worlds, with boss fights, rockets and Multi-Ball.</p>
-                                <ul class="tags"><li>Phone</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2025-09-22" data-tags="galactic defender space shooter galaga arcade game vibe coded">
-                        <article class="card">
-                            <div class="shot-wrap" data-preview="vid/galactic.mp4"><img class="shot" src="img/galactic.jpg" width="640" height="400" alt="Galactic Defender: a green ship fires up the screen at red enemy fighters, score 100 in wave 1" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://galacticdefender.sala.company">Galactic Defender</a></h3></div>
-                                <p>A Galaga-inspired space shooter. Blast through the waves.</p>
-                                <ul class="tags"><li>Phone</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                </ul>
-            </section>
-
-            <!-- ── AI ────────────────────────────────────────────── -->
-            <section class="group" id="ai" data-cat="ai" aria-labelledby="ai-title">
-                <div class="group-head">
-                    <h2 id="ai-title">AI</h2>
-                    <p>AI in your browser, plus plain-language guides to AI itself.</p>
-                </div>
-                <ul class="grid">
-                    <li class="item" data-added="2026-10-27" data-tags="how does it work how things work explainer exploded view diagram parts engine scissors can opener zipper refrigerator house tell me why picture book kids children education learn ai claude openai image arabic language languages 3d sketchfab wikipedia">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/how.jpg" width="640" height="400" alt="How: a pair of scissors drawn on cream paper with its parts numbered 1, 2 and 3" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://how.sala.company">How — How does it work?</a></h3></div>
-                                <p>Type a thing and see how it works, pulled apart and numbered.</p>
-                                <ul class="tags"><li>17 languages</li><li>Your AI key</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2026-10-13" data-tags="scene to story video story writer writing poem poetry screenplay prose haiku fairy tale noir ai claude camera youtube transcribe describe quill parchment scroll arabic language languages">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/story.jpg" width="640" height="400" alt="Scene to Story: a parchment page with a gold quill logo and the words One minute of life, written as a story" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://story.sala.company">Scene to Story</a></h3></div>
-                                <p>AI turns a one-minute video into a story, poem or screenplay.</p>
-                                <ul class="tags"><li>Your AI key</li><li>Arabic</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2025-09-22" data-tags="webai web ai private local chat llm llama phi mistral qwen gemma tinyllama webgpu webllm offline">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/webai.jpg" width="640" height="400" alt="WebAI: a chat window with a model picker" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://webai.sala.company">WebAI — Private AI Chat</a></h3></div>
-                                <p>Chat with open models that run on your own device.</p>
-                                <ul class="tags"><li>Private</li><li>Needs WebGPU</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2026-07-31" data-tags="harmony suno ai music song prompt builder lyrics">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/harmony.jpg" width="640" height="400" alt="Harmony: the song idea form and generated prompt output" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://harmony.sala.company">Harmony</a></h3></div>
-                                <p>Turn a rough song idea into a ready Suno prompt.</p>
-                                <ul class="tags"><li>Music</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                </ul>
-            </section>
-
-            <!-- ── Watch & listen ────────────────────────────────── -->
-            <section class="group" id="watch" data-cat="watch" aria-labelledby="watch-title">
-                <div class="group-head">
-                    <h2 id="watch-title">Watch &amp; listen</h2>
-                    <p>Radio, live TV and a retro iPod.</p>
-                </div>
-                <ul class="grid">
-                    <li class="item" data-added="2026-10-16" data-updated="2026-11-10" data-update-note="New station finder" data-tags="sala radio internet radio online radio stations stream streaming player station finder station picker browse by country genre fm am music news talk jazz classical rock pop electronic somafm radio browser iprd m3u pls icecast shoutcast songs now playing presets favorites share sleep timer free">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/radio.jpg" width="640" height="400" alt="Sala Radio: the station picker up close, with columns for countries, genres and stations, France chosen and its stations listed with their logos" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://radio.sala.company">Sala Radio</a></h3></div>
-                                <p>Free internet radio with a new finder: reach your station among thousands in a few taps.</p>
-                                <ul class="tags"><li>Station finder</li><li>Presets</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2026-10-16" data-updated="2026-11-10" data-update-note="Channel finder and AirPlay to Apple TV" data-tags="sala video m3u tv video live tv television channels iptv iptv-org free-tv playlist m3u8 hls stream streaming player channel finder channel picker browse by language country genre airplay apple tv cast send share link vlc retro news sports movies music kids presets favorites free">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/video.jpg" width="640" height="400" alt="Sala Video: the channel picker up close, with columns for countries, genres and channels, Kuwait chosen and its Arabic channels listed with flags" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://video.sala.company">Sala Video</a></h3></div>
-                                <p>12,000 free live TV channels, found in a few taps and sent to your Apple TV.</p>
-                                <ul class="tags"><li>AirPlay</li><li>Channel finder</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2026-02-19" data-tags="ipod music player classic mp3 audio browser">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/music.jpg" width="640" height="400" alt="iPod Classic Player: a white iPod with a click wheel" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://music.sala.company">iPod Classic Player</a></h3></div>
-                                <p>Play your own MP3s on a click wheel.</p>
-                                <ul class="tags"><li>Your files</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                </ul>
-            </section>
-
-            <!-- ── Create ────────────────────────────────────────── -->
-            <section class="group" id="create" data-cat="create" aria-labelledby="create-title">
-                <div class="group-head">
-                    <h2 id="create-title">Create</h2>
-                    <p>Toys for drawing and making.</p>
-                </div>
-                <ul class="grid">
-                    <li class="item" data-added="2026-10-14" data-tags="artograph spirograph drawing draw art gears wheel ring pen pattern rosette spiral toy creative svg png recipes layers">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/artograph.jpg" width="640" height="400" alt="Artograph: a spirograph pattern of teal, violet and coral loops beside one-tap recipes and numbered steps for picking a ring and a wheel" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://art.sala.company">Artograph</a></h3></div>
-                                <p>A Spirograph in your browser. Save as PNG or SVG.</p>
-                                <ul class="tags"><li>Phone</li><li>Share link</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-added="2025-09-25" data-tags="secret emoji hidden message steganography unicode encode">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/secret.jpg" width="640" height="400" alt="Secret Emoji Messenger: encode and decode panels with an emoji picker" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://secret.sala.company">Secret Emoji Messenger</a></h3></div>
-                                <p>Hide a message inside an emoji, then paste it anywhere.</p>
-                                <ul class="tags"><li>Fun</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                </ul>
-            </section>
-
-            <!-- ── More: older and simpler pieces, in smaller cards. data-cat keeps each in its category's filter ── -->
-            <section class="group" id="more" data-cat="more" aria-labelledby="more-title">
-                <div class="group-head">
-                    <h2 id="more-title">More</h2>
-                    <p>Earlier experiments and reading.</p>
-                </div>
-                <ul class="grid mini">
-                    <li class="item" data-cat="games" data-added="2025-09-22" data-tags="tetris puzzle blocks game vibe coded">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/tetris.jpg" width="640" height="400" alt="Tetris: a stack of colored blocks with a yellow square falling, beside the score and controls" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://tetris.sala.company">Vibe Coded Tetris</a></h3></div>
-                                <p>The world's most popular puzzle game. Stack blocks, clear lines.</p>
-                                <ul class="tags"><li>Puzzle</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-cat="ai" data-added="2025-09-28" data-tags="learn ai how artificial intelligence neural networks language models explainer education">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/understand.jpg" width="640" height="400" alt="How AI Works: the opening page, AI Explained" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://understand.sala.company">How AI Works</a></h3></div>
-                                <p>AI explained in plain language, from rules to large language models.</p>
-                                <ul class="tags"><li>Read</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                    <li class="item" data-cat="ai" data-added="2025-09-22" data-tags="ai tools collection directory resources websites experiments free">
-                        <article class="card">
-                            <div class="shot-wrap"><img class="shot" src="img/ai.jpg" width="640" height="400" alt="AI Tools Collection: a table of AI websites and what they're best for" loading="lazy"></div>
-                            <div class="card-body">
-                                <div class="card-title-row"><h3><a href="https://ai.sala.company">AI Tools Collection</a></h3></div>
-                                <p>A curated directory of AI sites, and which ones are free.</p>
-                                <ul class="tags"><li>Directory</li></ul>
-                            </div>
-                        </article>
-                    </li>
-                </ul>
-            </section>
-
-
-            <div id="no-results" aria-live="polite"><p id="nr-text">Nothing matches that yet. Try another word, or show all categories. More apps are on the way.</p><div class="nr-actions" id="nr-actions"></div></div>
-
-            <!-- ── Newsletter, store and about ───────────────────── -->
-            <div class="extras">
-                <section class="extra feature" aria-labelledby="newsletter-title">
-                    <h2 id="newsletter-title">Early Wake Up Club</h2>
-                    <p>A newsletter on technology, business and AI, from the AI chip race to crypto and big tech.</p>
-                    <ul aria-label="Recent articles">
-                        <li><a href="https://mutawa.substack.com/p/the-trillion-dollar-club">The Trillion Dollar Club</a></li>
-                        <li><a href="https://mutawa.substack.com/p/from-mining-bitcoin-to-powering-chatgpt">From Mining Bitcoin to Powering ChatGPT</a></li>
-                        <li><a href="https://mutawa.substack.com/p/the-great-ai-chip-war-how-china-and">The Great AI Chip War</a></li>
-                    </ul>
-                    <p class="go"><a href="https://mutawa.substack.com">Read the newsletter →</a></p>
-                </section>
-                <section class="extra" aria-labelledby="store-title">
-                    <h2 id="store-title">The store</h2>
-                    <p>Ebooks from Sala Company: sci-fi thrillers like <em>The Boy Who Defied the Machine</em>, AI guides, business and children's books.</p>
-                    <p class="go"><a href="https://www.sala.company">Visit the store →</a></p>
-                </section>
-                <section class="extra" aria-labelledby="vibe-title">
-                    <h2 id="vibe-title">Vibe coded</h2>
-                    <p>Almost everything here was built by describing it to an AI and refining it together, rather than written line by line.</p>
-                    <p class="go"><a href="#about">About and FAQ →</a></p>
-                </section>
-            </div>
-
-            <!-- ── About / FAQ: plain text for readers and search engines ── -->
-            <section class="about" id="about" aria-labelledby="about-title">
-                <h2 id="about-title">About Sala Company</h2>
-                <p>Sala Company makes free web apps that run right in your browser, on desktop or phone. There's nothing to install and no account to create. Almost everything here was vibe coded: built by describing it to an AI and refining it together, rather than written line by line.</p>
-                <ul>
-                    <li><strong>Live data:</strong> <a href="https://news.sala.company">Sala News</a>, world headlines from about 95 sources; <a href="https://heat.sala.company">Heat</a>, market heatmaps for crypto, currencies, metals, energy, US stock ETFs and government bonds; and <a href="https://flattery.sala.company">Flattery</a>, free clones of the apps you pay for, rated by the crowd.</li>
-                    <li><strong>Games:</strong> arcade games from Yeti and Heli Attack to Rizq, a roguelike set in Kuwait, and Last Marine Standing, a 90s shooter.</li>
-                    <li><strong>AI:</strong> How, a picture book that draws how any thing works; Scene to Story, which writes a story from a one-minute video; and WebAI, a private AI chat that runs on your own device.</li>
-                    <li><strong>Watch &amp; listen:</strong> <a href="https://video.sala.company">Sala Video</a>, about 12,000 free live TV channels you can send to an Apple TV, and <a href="https://radio.sala.company">Sala Radio</a>, internet radio with a finder that reaches any of thousands of stations in a few taps.</li>
-                    <li><strong>Create:</strong> Artograph, a Spirograph drawing toy, and an emoji secret-message maker.</li>
-                </ul>
-                <h2 class="faq-title">Questions</h2>
-
-                <details>
-                    <summary><h3>Is everything free?</h3></summary>
-                    <p>Yes. Every game and tool here is free to use in any modern browser, on desktop or phone. Only the <a href="https://www.sala.company">store</a> sells anything. The one exception is the AI behind <a href="https://how.sala.company">How</a> and <a href="https://story.sala.company">Scene to Story</a>, which you pay for through your own OpenRouter account, usually a few cents a page or a story. Sala Company charges nothing for it, and every answer already in How's gallery opens free.</p>
-                </details>
-
-                <details>
-                    <summary><h3>How does How draw how things work?</h3></summary>
-                    <p><a href="https://how.sala.company">How</a> sends your question to Claude, which works out the parts and the steps and writes a description of the picture; OpenAI's image model then paints one exploded view with each part numbered, and a cheap vision model checks the numbers landed on the right parts. Photos of the real thing come from Wikipedia and the 3D model from Sketchfab. Every page is kept by a small link service so it can be shared and reopened by anyone, with no sign-in and no AI.</p>
-                </details>
-
-                <details>
-                    <summary><h3>How does Scene to Story turn a video into a story?</h3></summary>
-                    <p><a href="https://story.sala.company">Scene to Story</a> takes still frames from your clip and turns the speech into text on your own device, so the video never leaves it. It then sends only those frames and the transcript to Claude, an AI made by Anthropic, which describes the scene and writes it up as prose, a poem, a screenplay or a fairy tale. It writes in the language of the video, or one you choose, and lays out right-to-left languages such as Arabic properly.</p>
-                </details>
-
-                <details>
-                    <summary><h3>Where does Sala News get its headlines?</h3></summary>
-                    <p><a href="https://news.sala.company">Sala News</a> reads about 95 public news, government, OSINT and disaster feeds, plus public Bluesky and Telegram channels and 29 news channels on YouTube, and rebuilds the feed every few minutes.</p>
-                </details>
-
-                <details>
-                    <summary><h3>Where does the market data in Heat come from?</h3></summary>
-                    <p><a href="https://heat.sala.company">Heat</a> uses CoinGecko and exchange candles for crypto, official ECB rates for currencies, Swissquote for precious metals, futures markets for oil and gas, Yahoo Finance for <a href="https://heat.sala.company/etfs/">US stock ETFs</a>, and the official publications of central banks and treasuries for <a href="https://heat.sala.company/rates/">bond yield curves</a>. It is a work in progress and not financial advice.</p>
-                </details>
-
-                <details>
-                    <summary><h3>How can an AI chat run privately in the browser?</h3></summary>
-                    <p><a href="https://webai.sala.company">WebAI</a> downloads an open model such as Llama, Qwen or Gemma once and runs it on your own graphics chip through WebGPU. Your messages are processed on your device and never sent to a server.</p>
-                </details>
-                <details>
-                    <summary><h3>What does this page remember about me?</h3></summary>
-                    <p>Only what makes it quicker for you on this device: the apps you open and pin, and when you last visited, so it can show Your apps, what's new since your last visit and what to try next. It stays in your browser's local storage and is never sent anywhere (page views are counted anonymously with GoatCounter). <b>Forget</b>, next to Your apps, erases it, and nothing is lost by staying away.</p>
-                </details>
-                <details>
-                    <summary><h3>How do I find a channel among thousands, and watch it on my Apple TV?</h3></summary>
-                    <p><a href="https://video.sala.company">Sala Video</a> and <a href="https://radio.sala.company">Sala Radio</a> have a Finder-style picker: choose a language, a country and a genre, and the list shrinks to a handful of channels or stations, or type in the search box. On an iPhone, iPad or Mac in Safari, Sala Video's AirPlay button sends the channel to your Apple TV, which streams it by itself so you can lock your phone. You can also share a channel list as a link, or copy a channel's link to play it in VLC.</p>
-                </details>
-            </section>
-        </main>
-
-        <footer>
-            <p>&copy; 2026 <a href="https://www.sala.company">Sala Company</a>. Free web apps, live data and games, vibe coded and running in your browser.</p>
-            <p><a class="follow-open" href="https://ntfy.sh/sala-company-new-apps" target="_blank" rel="noopener">🔔 Get updates</a> · <a href="https://github.com/jamalxcode">GitHub</a> · <a href="https://mutawa.substack.com">Newsletter</a> · <a href="https://www.sala.company">Store</a></p>
-        </footer>
-
-        <!-- ── Get updates: optional alerts through ntfy (no sign-up), sent by .github/workflows/alerts.yml ── -->
-        <dialog class="follow-dialog" id="follow-dialog" aria-labelledby="follow-title">
-            <form method="dialog">
-                <h2 id="follow-title">Get updates</h2>
-                <p>Free alerts in the ntfy app or your browser. No sign-up and no email. Choose how often:</p>
-                <div class="follow-opts">
-                    <a class="follow-opt" href="https://ntfy.sh/sala-company-new-apps" target="_blank" rel="noopener"><b>When a new app launches</b><span>Only launches, so a few alerts a month at most.</span></a>
-                    <a class="follow-opt" href="https://ntfy.sh/sala-company-weekly" target="_blank" rel="noopener"><b>Weekly roundup</b><span>Monday mornings: new apps and big updates. Skipped in quiet weeks.</span></a>
-                </div>
-                <p class="small">ntfy opens with a Subscribe button. To change how often or stop, unsubscribe in ntfy at any time. ntfy needs no account, and this page never learns who subscribes.</p>
-                <button class="done" value="close">Done</button>
-            </form>
-        </dialog>
-
-    </div><!-- /.wrap -->
-
-    <script>
-        // ── Theme: Auto (system) → Light → Dark, remembered per browser ──
-        const themeBtn = document.getElementById('theme-btn');
-        const themeLabels = { auto: '◐ Auto', light: '☀ Light', dark: '☾ Dark' };
-        function showTheme(t) {
-            themeBtn.textContent = themeLabels[t];
-            themeBtn.setAttribute('aria-label', 'Colour theme: ' + (t === 'auto' ? 'automatic' : t));
-        }
-        showTheme(document.documentElement.dataset.theme || 'auto');
-        themeBtn.addEventListener('click', () => {
-            const order = ['auto', 'light', 'dark'];
-            const next = order[(order.indexOf(document.documentElement.dataset.theme || 'auto') + 1) % 3];
-            if (next === 'auto') delete document.documentElement.dataset.theme;
-            else document.documentElement.dataset.theme = next;
-            try { next === 'auto' ? localStorage.removeItem('theme') : localStorage.setItem('theme', next); } catch (e) {}
-            showTheme(next);
-        });
-
+            <div><h3>My books</h3><p>Explore my science fiction, children’s books and guides to AI, including <a href="https://www.sala.company/">The Boy Who Defied the Machine</a>.</p></div>
+        </div>
+    </section>
+    </div>
+</main>
+<footer class="wrap">
+    <span>© 2026 Sala Company, Kuwait</span>
+    <div class="links"><a href="https://github.com/jamalxcode">GitHub</a><a href="https://mutawa.substack.com/">Newsletter</a><a href="https://ntfy.sh/sala-company-new-apps">New app alerts</a><a href="https://ntfy.sh/sala-company-weekly">Weekly updates</a></div>
+</footer>
+<script>
         const items   = [...document.querySelectorAll('.item')];
         const groups  = [...document.querySelectorAll('.group')];
-        const filters = [...document.querySelectorAll('.filter')];
-        const DAY = 86400000;
-        const age = item => (Date.now() - Date.parse(item.dataset.added)) / DAY;
         const link = item => item.querySelector('h3 a');
-        // An item's category: its own data-cat (cards in More) or its section's
-        const catOf = item => item.dataset.cat || item.closest('.group').dataset.cat;
-        const CAT_NAMES = { live: 'Live data', games: 'Games', ai: 'AI', watch: 'Watch & listen', create: 'Create' };
-        const nameOf = item => link(item).textContent.split(' — ')[0];
-        const lineOf = item => item.querySelector('.card-body p').textContent.trim();
-        const dayOf = t => new Date(t).toISOString().slice(0, 10);
-        const changedDay = item => item.dataset.updated && item.dataset.updated > item.dataset.added ? item.dataset.updated : item.dataset.added;
-        const dateFmt = new Intl.DateTimeFormat('en-GB', { day: 'numeric', month: 'short' });
-
+        const nameOf = item => link(item).textContent;
         // ── Personal state, only in this browser: opened apps, pins and visits. Never sent anywhere; Forget clears it ──
         const STORE = 'sala-go';
         const fresh0 = () => ({ v: 1, opens: {}, pins: [], lastVisit: 0, prevVisit: 0 });
@@ -1223,59 +1038,9 @@
             me.opens[k] = { n: o.n + 1, last: Date.now() };
             save();
         }
-        // Any link to an app counts as opening it: cards, carousel, shelves, the live strip, Heat's market links
         const onOpen = e => { const a = e.target.closest && e.target.closest('a[href]'); const it = a && itemFor(a.href); if (it) recordOpen(it); };
         document.addEventListener('click', onOpen, true);
         document.addEventListener('auxclick', e => { if (e.button === 1) onOpen(e); }, true);
-        const daysAgo = t => {
-            const d = Math.floor((Date.now() - t) / DAY);
-            return d < 1 ? 'today' : d === 1 ? 'yesterday' : d < 7 ? d + ' days ago' : d < 30 ? Math.round(d / 7) + (d < 11 ? ' week ago' : ' weeks ago') : 'a while ago';
-        };
-        function tile(item, metaText, metaClass) {
-            const a = document.createElement('a');
-            a.href = link(item).href;
-            const img = document.createElement('img');
-            img.src = item.querySelector('.shot').getAttribute('src');
-            img.alt = ''; img.width = 172; img.height = 172; img.loading = 'lazy';
-            const name = document.createElement('span');
-            name.className = 'name'; name.textContent = nameOf(item);
-            const meta = document.createElement('span');
-            meta.className = 'meta' + (metaClass ? ' ' + metaClass : ''); meta.textContent = metaText;
-            a.append(img, name, meta);
-            const li = document.createElement('li');
-            li.append(a);
-            return li;
-        }
-
-        // ── App count in the hero, the search box and on each filter ──
-        document.getElementById('app-count').textContent = items.length + ' free apps';
-        document.getElementById('search').placeholder = 'Search ' + items.length + ' apps, games and tools…';
-        filters.forEach(btn => {
-            const n = btn.dataset.filter === 'all' ? items.length : items.filter(i => catOf(i) === btn.dataset.filter).length;
-            const span = document.createElement('span');
-            span.className = 'n';
-            span.textContent = n;
-            btn.append(' ', span);
-        });
-
-        // ── New badge: on for 30 days after data-added ──
-        items.forEach(item => {
-            if (age(item) > 30) return;
-            const badge = document.createElement('span');
-            badge.className = 'badge badge-new';
-            badge.textContent = 'New';
-            item.querySelector('.shot-wrap').append(badge);
-        });
-        // ── Updated badge: 21 days after data-updated (data-update-note says what changed), unless it's still New ──
-        items.forEach(item => {
-            if (!item.dataset.updated || age(item) <= 30 || (now - Date.parse(item.dataset.updated)) / DAY > 21) return;
-            const badge = document.createElement('span');
-            badge.className = 'badge badge-updated';
-            badge.textContent = 'Updated';
-            if (item.dataset.updateNote) badge.title = 'Updated ' + dateFmt.format(new Date(item.dataset.updated)) + ': ' + item.dataset.updateNote;
-            item.querySelector('.shot-wrap').append(badge);
-        });
-
         // ── Hover-to-play: game cards with data-preview play a muted 4-second loop while the pointer is over them or
         //    the card has keyboard focus. Only on devices with a real hover (not phones), never with reduced motion or
         //    Save-Data, and each video downloads only on first hover. ──
@@ -1285,11 +1050,6 @@
         if (canPreview) {
             document.querySelectorAll('.shot-wrap[data-preview]').forEach(wrap => {
                 const card = wrap.closest('.card');
-                const hint = document.createElement('span');
-                hint.className = 'play-hint';
-                hint.setAttribute('aria-hidden', 'true');
-                hint.innerHTML = '<svg viewBox="0 0 10 10"><path d="M2 1l7 4-7 4z"/></svg>Preview';
-                wrap.append(hint);
                 let video = null;
                 const play = () => {
                     if (!video) {
@@ -1345,291 +1105,85 @@
             });
             item.querySelector('.shot-wrap').append(btn);
         });
+const get = id => document.getElementById(id);
+const search = get('search');
+if (window.innerWidth > 420) search.placeholder = 'Search projects';
+const feature = get('chicken-test');
+const games = [...document.querySelectorAll('.game')];
+const mine = get('mine');
+const entries = [...games, ...items];
+const index = entries.map(item => [item, [item.dataset.search || item.dataset.tags, item.textContent, item.closest('[data-cat]')?.dataset.cat || 'games'].join(' ').toLowerCase()]);
+function renderMine() {
+    const saved = me.pins.map(k=>byKey.get(k)).filter(Boolean);
+    const recent = items.filter(i=>tried(i) && !pinned(i)).sort((a,b)=>me.opens[keyOf(b)].last-me.opens[keyOf(a)].last).slice(0,4);
+    const list = saved.concat(recent);
+    mine.hidden = !list.length || !!search.value.trim();
+    mine.querySelector('ul').replaceChildren(...list.map(i=>{
+        const li = document.createElement('li');
+        const a = document.createElement('a');
+        const img = i.querySelector('.shot').cloneNode();
+        img.alt = '';
+        a.href = link(i).href;
+        a.append(img, nameOf(i));
+        li.append(a);
+        return li;
+    }));
+}
+get('forget').onclick = () => {
+    if (!confirm('Remove your pins and recently opened apps from this browser?')) return;
+    me = fresh0();
+    save();
+    items.forEach(i => paintPin(i.querySelector('.pin'),i));
+    renderMine();
+};
+const shuffle = get('surprise');
+shuffle.onclick = () => {
+    const pool = items.filter(i => i.closest('#games') && !i.hidden);
+    const newGames = pool.filter(i=>!tried(i));
+    const choices = newGames.length ? newGames : pool;
+    if(choices.length) link(choices[Math.floor(Math.random()*choices.length)]).click();
+};
+function applySearch(scroll = false){
+    const q = search.value.trim().toLowerCase();
+    const tokens = q.split(/\s+/);
+    const result = index.filter(([item, text])=>tokens.every(token=>text.includes(token))).map(([item])=>item);
+    feature.hidden = !games.some(i => result.includes(i));
+    get('about').hidden = !!q;
+    get('matches').hidden = !q;
+    shuffle.hidden = !!q;
+    items.forEach(i=>i.hidden = !result.includes(i));
+    groups.forEach(g=>g.hidden = !g.querySelector('.item:not([hidden])'));
+    if(q) {
+        get('count').textContent = result.length ? result.length + (result.length===1?' project found':' projects found') : 'No matching projects';
+    }
+    renderMine();
+    if(scroll) window.scrollTo(0,0);
+    return result;
+}
+search.oninput = () => applySearch(true);
+search.onkeydown = e => {
+    if(e.key==='Enter') {
+        const matches = applySearch(true);
+        if(matches.length===1) matches[0].querySelector('a').click();
+    }
+    if(e.key==='Escape') { search.value=''; applySearch(true); }
+};
+get('clear').onclick = () => {search.value='';applySearch(true);search.focus()};
+document.querySelectorAll('.top a').forEach(a=>a.addEventListener('click',()=>{search.value='';applySearch()}));
+document.addEventListener('keydown',e=>{
+    if(e.key==='/' && !e.ctrlKey && !e.metaKey && !e.altKey && document.activeElement!==search) {
+        e.preventDefault();search.focus();
+    }
+});
+search.value = new URLSearchParams(location.search).get('q') || '';
+applySearch();
+window.addEventListener('pageshow', () => applySearch());
 
-        // ── Your apps: pins first, then recently opened; how many apps you've tried; one thing to try next ──
-        const mine = document.getElementById('mine');
-        function renderMine() {
-            const pins = me.pins.map(k => byKey.get(k)).filter(Boolean);
-            const recent = items.filter(i => tried(i) && !pinned(i)).sort((a, b) => me.opens[keyOf(b)].last - me.opens[keyOf(a)].last);
-            const list = [...pins, ...recent].slice(0, 10);
-            const shelf = document.getElementById('mine-shelf');
-            shelf.replaceChildren(...list.map(i => pinned(i) ? tile(i, '★ Pinned', 'pinned') : tile(i, 'Opened ' + daysAgo(me.opens[keyOf(i)].last))));
-            const n = items.filter(tried).length;
-            document.getElementById('mine-progress').textContent = n ? 'Tried ' + n + ' of ' + items.length : '';
-            // Next to try: something new to you, in the same category as the app you opened last, newest first
-            const next = document.getElementById('next-up');
-            const last = recent[0] || items.filter(tried).sort((a, b) => me.opens[keyOf(b)].last - me.opens[keyOf(a)].last)[0];
-            const fresh1 = items.filter(i => !tried(i) && !pinned(i)).sort((a, b) => changedDay(b).localeCompare(changedDay(a)));
-            const pick = last && (fresh1.find(i => catOf(i) === catOf(last)) || fresh1[0]);
-            next.replaceChildren();
-            if (pick) {
-                next.append((last ? 'You opened ' + nameOf(last) + '. Next to try: ' : 'Next to try: '));
-                const a = document.createElement('a');
-                a.href = link(pick).href; a.textContent = nameOf(pick);
-                next.append(a, ' — ' + lineOf(pick));
-            } else if (n === items.length) {
-                next.append("You've tried every app here. ");
-                const b = document.createElement('a');
-                b.href = 'https://ntfy.sh/sala-company-new-apps'; b.className = 'follow-open'; b.textContent = '🔔 Get told when the next one launches';
-                next.append(b);
-                bindFollow(b);
-            }
-            next.hidden = !next.childNodes.length;
-            mine.hidden = !list.length;
-            mineHidden = mine.hidden;
-            if (typeof applyFilters === 'function') applyFilters();
-        }
-        let mineHidden = true;
-        document.getElementById('mine-forget').addEventListener('click', () => {
-            if (!confirm('Forget your pinned and recently opened apps, and your last visit, on this device?')) return;
-            try { localStorage.removeItem(STORE); } catch (e) {}
-            me = fresh0(); me.lastVisit = Date.now(); save();
-            document.querySelectorAll('.pin').forEach((btn, n) => paintPin(btn, items[n]));
-            renderMine();
-            setHero();
-        });
-
-        // ── What's new: "New since your last visit" for returning visitors (new and updated apps), else "Just added" ──
-        const freshSection = document.getElementById('fresh');
-        let fresh = [];
-        (function renderFresh() {
-            const shelf = document.getElementById('shelf');
-            const title = document.getElementById('fresh-title'), sub = document.getElementById('fresh-sub');
-            const meta = i => (i.dataset.updated && changedDay(i) === i.dataset.updated
-                ? 'Updated · ' + (i.dataset.updateNote || dateFmt.format(new Date(i.dataset.updated)))
-                : CAT_NAMES[catOf(i)] + ' · ' + dateFmt.format(new Date(i.dataset.added)));
-            const byChange = (a, b) => changedDay(b).localeCompare(changedDay(a));
-            if (me.prevVisit) {
-                const since = dayOf(me.prevVisit);
-                fresh = items.filter(i => changedDay(i) >= since).sort(byChange).slice(0, 10);
-                title.textContent = fresh.length ? 'New since your last visit' : 'Nothing new since your last visit';
-                if (!fresh.length) { sub.textContent = 'Everything here is as you left it on ' + dateFmt.format(new Date(me.prevVisit)) + '.'; sub.hidden = false; }
-            } else {
-                fresh = items.filter(i => (now - Date.parse(changedDay(i))) / DAY <= 45).sort(byChange).slice(0, 10);
-            }
-            shelf.replaceChildren(...fresh.map(i => tile(i, meta(i))));
-            shelf.hidden = !fresh.length;
-            freshSection.hidden = !fresh.length && !me.prevVisit;
-        })();
-
-        // ── Hero: one main action. Returning visitors get their last app back in one tap; first visits browse ──
-        function setHero() {
-            const main = document.getElementById('cta-main'), alt = document.getElementById('cta-alt');
-            const last = items.filter(tried).sort((a, b) => me.opens[keyOf(b)].last - me.opens[keyOf(a)].last)[0];
-            if (last && now - me.opens[keyOf(last)].last < 30 * DAY) {
-                main.href = link(last).href; main.textContent = 'Back to ' + nameOf(last);
-                alt.href = '#apps'; alt.textContent = 'Browse all apps';
-            } else {
-                main.href = '#apps'; main.textContent = 'Browse all apps';
-                alt.href = '#live'; alt.innerHTML = '<span class="pulse" aria-hidden="true"></span>What\'s live now';
-            }
-        }
-        setHero();
-
-        // ── Get updates: the dialog offers the two alert frequencies; without the dialog the link opens ntfy directly ──
-        const followDialog = document.getElementById('follow-dialog');
-        function bindFollow(a) {
-            if (!followDialog.showModal) return;
-            a.addEventListener('click', e => { e.preventDefault(); followDialog.showModal(); });
-        }
-        document.querySelectorAll('.follow-open').forEach(bindFollow);
-        followDialog.addEventListener('click', e => { if (e.target === followDialog) followDialog.close(); });
-
-        // ── Featured carousel: dots, arrows, and a slow auto-advance that pauses on hover, focus or reduced motion ──
-        const slides = [...document.querySelectorAll('.slide')];
-        const dots = document.getElementById('dots');
-        let current = 0, timer = null;
-        function show(i) {
-            current = (i + slides.length) % slides.length;
-            slides.forEach((s, n) => {
-                s.classList.toggle('on', n === current);
-                s.inert = n !== current;
-                s.querySelector('img').loading = 'eager';
-            });
-            [...dots.children].forEach((d, n) => d.setAttribute('aria-current', String(n === current)));
-        }
-        slides.forEach((s, n) => {
-            const d = document.createElement('button');
-            d.type = 'button';
-            d.className = 'dot';
-            d.setAttribute('aria-label', 'Show ' + s.querySelector('.slide-name').textContent);
-            d.addEventListener('click', () => { show(n); stop(); });
-            dots.append(d);
-        });
-        document.getElementById('prev').addEventListener('click', () => { show(current - 1); stop(); });
-        document.getElementById('next').addEventListener('click', () => { show(current + 1); stop(); });
-        document.getElementById('carousel-nav').hidden = false;
-        const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
-        // One full cycle, then it rests on the first slide (a clear stopping point; arrows and dots still work)
-        let cycled = false;
-        function start() {
-            if (still || timer || cycled) return;
-            timer = setInterval(() => { if (current === slides.length - 1) { cycled = true; stop(); } show(current + 1); }, 6000);
-        }
-        function stop() { clearInterval(timer); timer = null; }
-        const carousel = document.querySelector('.carousel');
-        carousel.addEventListener('mouseenter', stop);
-        carousel.addEventListener('mouseleave', start);
-        carousel.addEventListener('focusin', stop);
-        show(0);
-        start();
-
-        // ── Live: the top breaking story (strip and News card) and Heat's prices (strip), refreshed every 2 minutes
-        //    while the page is visible. Either feed failing leaves the static text and links in place. ──
-        const lsHead = document.getElementById('ls-head'), lsMeta = document.getElementById('ls-meta'), lsPrices = document.getElementById('ls-prices');
-        const ago = t => {
-            const m = Math.round((Date.now() - t) / 60000);
-            return m < 1 ? 'just now' : m < 60 ? m + ' min ago' : Math.round(m / 60) + ' h ago';
-        };
-        let newsAt = 0;
-        function loadNews() {
-            return fetch('https://news.sala.company/breaking.json', { cache: 'no-store' })
-                .then(r => r.ok ? r.json() : Promise.reject())
-                .then(data => {
-                    const top = data.stories && data.stories[0];
-                    newsAt = Date.parse(data.generated_at) || Date.now();
-                    if (!top || !top.title) { lsMeta.textContent = 'Sala News · no breaking story right now · ' + ago(newsAt); return; }
-                    const n = (top.sources || []).length;
-                    const label = (n > 1 ? 'Breaking · ' + n + ' sources' : 'Breaking') + (top.source ? ' · ' + top.source : '');
-                    lsHead.textContent = top.title;
-                    lsMeta.textContent = label + ' · ' + ago(Date.parse(top.newest) || newsAt);
-                    const text = document.querySelector('#breaking span:last-child');
-                    text.textContent = top.title;
-                    const small = document.createElement('small');
-                    small.textContent = label;
-                    text.append(small);
-                })
-                .catch(() => {});
-        }
-        const money = (v, unit) => '$' + v.toLocaleString('en-US', { maximumFractionDigits: v >= 1000 ? 0 : 2, minimumFractionDigits: v >= 1000 ? 0 : 2 });
-        let lastPx = {};
-        function loadPrices() {
-            return fetch('https://heat.sala.company/pulse.json', { cache: 'no-store' })
-                .then(r => r.ok ? r.json() : Promise.reject())
-                .then(data => {
-                    if (!data.items || !data.items.length) return;
-                    const at = data.generated ? ' · ' + ago(data.generated) : '';
-                    lsPrices.replaceChildren(...data.items.map(it => {
-                        const li = document.createElement('li');
-                        const a = document.createElement('a');
-                        a.href = it.href;
-                        const chg = typeof it.chg === 'number' ? it.chg : null;
-                        const dir = chg === null || Math.abs(chg) < 0.005 ? 'flat' : chg > 0 ? 'up' : 'down';
-                        const chgText = chg === null ? '24h —' : (dir === 'up' ? '▲ ' : dir === 'down' ? '▼ ' : '') + Math.abs(chg).toFixed(2) + '%';
-                        a.title = it.label + ' ' + money(it.price) + ' per ' + it.unit.replace('USD/', '').replace('USD', 'coin') + ', 24h change ' + (chg === null ? 'unknown' : chg.toFixed(2) + '%') + at + ' · from Heat';
-                        a.innerHTML = '<span class="ls-sym"></span><span class="ls-px"></span><span class="ls-chg ' + dir + '"></span>';
-                        a.children[0].textContent = it.label;
-                        a.children[1].textContent = money(it.price);
-                        a.children[2].textContent = chgText;
-                        if (lastPx[it.id] && lastPx[it.id] !== it.price && !still) a.classList.add('tick');
-                        lastPx[it.id] = it.price;
-                        li.append(a);
-                        return li;
-                    }));
-                })
-                .catch(() => {});
-        }
-        function refreshLive() { if (!document.hidden) { loadNews(); loadPrices(); } }
-        refreshLive();
-        setInterval(refreshLive, 120000);
-        document.addEventListener('visibilitychange', refreshLive);
-
-        // ── Surprise me: a random app you haven't tried yet (any app once you've tried them all) ──
-        const surprise = document.getElementById('surprise');
-        surprise.setAttribute('aria-label', 'Surprise me: open a random app you haven\'t tried yet');
-        surprise.addEventListener('click', () => {
-            const pool = items.filter(i => !tried(i));
-            const pickFrom = pool.length ? pool : items;
-            const it = pickFrom[Math.floor(Math.random() * pickFrom.length)];
-            recordOpen(it);
-            location.href = link(it).href;
-        });
-
-        // ── Filters and search ──
-        let activeCategory = 'all';
-        let searchQuery    = '';
-
-        function applyFilters() {
-            let total = 0;
-            groups.forEach(group => {
-                let shown = 0;
-                group.querySelectorAll('.item').forEach(item => {
-                    const text = (item.dataset.tags + ' ' + item.querySelector('.card-body').textContent).toLowerCase();
-                    const show = (activeCategory === 'all' || catOf(item) === activeCategory) && (!searchQuery || text.includes(searchQuery));
-                    item.hidden = !show;
-                    if (show) shown++;
-                });
-                group.hidden = shown === 0;
-                total += shown;
-            });
-            const browsing = activeCategory === 'all' && !searchQuery;
-            freshSection.hidden = !browsing || (!fresh.length && !me.prevVisit);
-            mine.hidden = !browsing || mineHidden;
-            document.getElementById('no-results').style.display = total === 0 ? 'block' : 'none';
-            if (total === 0) noResults();
-        }
-
-        // ── No results: say what was searched and offer a way forward ──
-        function noResults() {
-            const text = document.getElementById('nr-text'), box = document.getElementById('nr-actions');
-            text.textContent = searchQuery
-                ? 'No app matches “' + search.value.trim() + '”' + (activeCategory !== 'all' ? ' in ' + CAT_NAMES[activeCategory] : '') + ' yet.'
-                : 'Nothing here yet. More apps are on the way.';
-            const btn = (label, fn) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = label; b.addEventListener('click', fn); return b; };
-            const acts = [];
-            if (searchQuery) acts.push(btn('Clear search', () => { search.value = ''; searchQuery = ''; applyFilters(); search.focus(); }));
-            if (activeCategory !== 'all') acts.push(btn('Search all categories', () => filters[0].click()));
-            // A few apps to try instead: new to you first, newest first
-            items.filter(i => !tried(i)).concat(items.filter(tried)).sort((a, b) => changedDay(b).localeCompare(changedDay(a))).slice(0, 3).forEach(i => {
-                const a = document.createElement('a'); a.href = link(i).href; a.textContent = 'Try ' + nameOf(i); acts.push(a);
-            });
-            acts.push(btn('🔔 Get updates', () => followDialog.showModal ? followDialog.showModal() : (location.href = 'https://ntfy.sh/sala-company-new-apps')));
-            box.replaceChildren(...acts);
-        }
-
-        filters.forEach(btn => {
-            btn.addEventListener('click', () => {
-                filters.forEach(b => b.setAttribute('aria-pressed', String(b === btn)));
-                activeCategory = btn.dataset.filter;
-                applyFilters();
-            });
-        });
-
-        const search = document.getElementById('search');
-        search.addEventListener('input', (e) => {
-            searchQuery = e.target.value.trim().toLowerCase();
-            applyFilters();
-        });
-        // Searching from the top of the page jumps down to the results
-        search.addEventListener('keydown', (e) => {
-            if (e.key !== 'Enter') return;
-            const shown = items.filter(i => !i.hidden);
-            if (searchQuery && shown.length === 1) { link(shown[0]).click(); return; }   // one match: open it
-            document.getElementById('apps').scrollIntoView({ behavior: still ? 'auto' : 'smooth' });
-        });
-        // "/" jumps to the search box from anywhere on the page (not while typing in a field)
-        document.addEventListener('keydown', (e) => {
-            if (e.key !== '/' || e.ctrlKey || e.metaKey || e.altKey || /^(INPUT|TEXTAREA|SELECT)$/.test(document.activeElement.tagName) || document.activeElement.isContentEditable) return;
-            e.preventDefault();
-            search.focus();
-        });
-        if (matchMedia('(hover: hover) and (pointer: fine)').matches) search.placeholder += '  Press /';
-
-        renderMine();
-
-        // ?q=… in the address (e.g. go.sala.company/?q=heat) starts with that search, as the site's structured data promises
-        const q = new URLSearchParams(location.search).get('q');
-        if (q) {
-            search.value = q;
-            searchQuery = q.trim().toLowerCase();
-            applyFilters();
-            document.getElementById('apps').scrollIntoView();
-        }
-    </script>
+</script>
 <!-- GoatCounter analytics (not loaded on localhost; paths are prefixed with the host so all *.sala.company apps share one dashboard) -->
 <script>
   (function () {
-    if (/^(localhost|127\.0\.0\.1|\[::1\])$/.test(location.hostname)) return;
+    if (location.hostname !== 'go.sala.company') return;
     window.goatcounter = { endpoint: 'https://salacompany.goatcounter.com/count', path: function (p) { return location.host + p; } };
     var s = document.createElement('script');
     s.async = true;
